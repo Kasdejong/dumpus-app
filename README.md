@@ -48,6 +48,24 @@
 
 The screenshots and cards show a made-up account.
 
+## Run it yourself
+
+This fork has no release builds, and the App Store, Google Play and web app buttons above are upstream's, which use upstream's server. To run this version on your computer, you need git, Node.js 22.22.2+, 24.15+ or 26+, and Go 1.26. Without Go, the build finishes but the app can't read a package.
+
+```bash
+git clone -b offline-only https://github.com/Kasdejong/dumpus-app.git
+cd dumpus-app
+npm install -g corepack@latest
+corepack enable
+pnpm install
+pnpm build
+pnpm start
+```
+
+`npm install -g corepack@latest` and `corepack enable` install Corepack and give you the pnpm version the project pins. Open the address `pnpm start` prints and choose the `package.zip` from Discord's email.
+
+[DEVELOPERS.md](DEVELOPERS.md) covers `pnpm dev`, the desktop app (Tauri) and the phone apps.
+
 ## Your data
 
 - You open the `package.zip` from Discord's email. The app turns it into a database with [`dumpus-processor`](processor), on your device, and keeps it there. The package isn't uploaded.

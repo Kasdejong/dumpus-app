@@ -1,3 +1,7 @@
+> **This is a modified fork of [Androz2091/dumpus-app](https://github.com/Androz2091/dumpus-app).**
+> The hosted backend (api.dumpus.app upload/processing and client error reporting) is removed, so the app only processes your Discord data package locally in the browser.
+> Modified on 2026-12-07 by Kasdejong. Licensed under GPL-3.0 like the original; see [LICENSE](LICENSE).
+
 <p align="center">
   <img src=".github/readme/hero.webp" alt="Five Dumpus share cards for a made-up account: 177,088 messages sent, top DMs, a 7-year recap, top servers and a 10 PM peak hour" width="100%">
 </p>

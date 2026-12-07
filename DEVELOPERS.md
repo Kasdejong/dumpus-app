@@ -2,8 +2,8 @@
 
 ## Local setup
 
-- Node.js >= `v22.13.0`
-- pnpm `12`, the version `packageManager` pins in `package.json`. Corepack runs it from `0.36.0` on (`npm i -g corepack@latest` updates an older one)
+- Node.js `22.22.2+`, `24.15+` or `26+`
+- pnpm `12`, the version `packageManager` pins in `package.json`. `npm i -g corepack@latest` then `corepack enable` provides it
 - Go `1.26`: `pnpm dev` and the builds compile [`processor/`](./processor) to WebAssembly first, for the app to read a package file on the device. Without Go, the app works but can't read a file
 - Visual Studio Code
 

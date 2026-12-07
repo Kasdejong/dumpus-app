@@ -21,15 +21,15 @@ export type ReadReply =
 export type ReadProgress = { progress: number };
 
 export type ReadPackage = {
-  /** The database, gzipped as the API serves one. */
+  /** The database, gzipped on this device. */
   gzipped: Uint8Array<ArrayBuffer>;
   packageID: string;
   version: string;
-  /** What encrypts the database for the server, and asks the API for it. */
+  /** A random key made on this device; the processor derives the package ID from it. */
   key: string;
 };
 
-/** A package the processor couldn't read; `code` is the API's for a package. */
+/** A package the processor couldn't read; `code` names why. */
 export class PackageReadError extends Error {
   constructor(
     readonly code: string,

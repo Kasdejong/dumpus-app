@@ -77,10 +77,14 @@ const usersCacheStorage = create(
 );
 
 export function syncAppStore() {
+  // A server load an older build left unfinished: the device starts over from the access screen.
+  const { loadingData, ...saved } = configStorage.getState()
+    .config as ConfigSlice & { loadingData?: unknown };
   useAppStore.setState({
     config: {
       ...useAppStore.getState().config,
-      ...configStorage.getState().config,
+      ...saved,
+      ...(loadingData ? { goToOnboardingAccess: true } : {}),
     },
     usersCache: usersCacheStorage.getState().usersCache,
   });

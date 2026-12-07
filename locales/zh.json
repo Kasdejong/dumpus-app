@@ -20,10 +20,6 @@
     "shared": {
       "previous": "上一頁",
       "trust": "為甚麼我要相信此app?",
-      "trustContent": [
-        "Dumpus 是 100% 開源的。您可以在 [GitHub](https://github.com/Androz2091/dumpus-app) 上查看代碼，甚至可以託管在自己的服務器上",
-        "您的數據包在此設備上讀取並保存。如果您仍有任何疑問，請隨時通過 contact@dumpus.app 與我們聯繫。"
-      ],
       "30DaysDelay": "請記住，最多可能需要 30 天才能收到電子郵件。要有耐心！",
       "getData": "如何獲取我的資料?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord 會在“Data Package”中記錄您在其應用程序上執行的每個操作。 Dumpus 分析此資料包以生成有關您帳戶的統計資料和訊息。"
       },
       {
-        "title": "我可以相信 Dumpus 嗎?",
-        "description": "這個“Data Package”非常敏感。這就是為什麼任何人都可以閱讀我們的代碼並了解我們用它做什麼（100% 開源）。儘管我們提供免費的處理伺服器，但您可以使用自己的伺服器來完全控制您的數據。"
+        "title": "我可以相信 Dumpus 嗎?"
       },
       {
         "title": "與您的朋友們分享!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "提交您的數據包",
-      "description": "選擇您最喜歡的方法",
-      "method": "方法 {{n}}",
-      "noPackageYet": "還沒有包裹?",
-      "methods": {
-        "link": {
-          "title": "輸入你的Discord連結",
-          "description": "您可以在從 Discord 收到的電子郵件中獲取它。複製標題為“**您可以在此處下載**”的按鈕中的鏈接。",
-          "discordLink": "Discord 連結",
-          "advanced": "進階設定",
-          "backendURL": "後端網址",
-          "optional": "選用項",
-          "backendURLHint": "您自己託管的開源伺服器網址",
-          "notice": "繼續操作即表示您同意我們的 [隱私政策](https://dumpus.app/legal/privacy) 和我們的 [條款](https://dumpus.app/legal/terms)。",
-          "explore": "探索！",
-          "errors": {
-            "required": "必填",
-            "url": "無效的連結",
-            "startWith": "鏈接必須以{{url}}開頭",
-            "emptyKey": "UPN key不能為空"
-          }
-        },
-        "email": {
-          "title": "轉寄電子郵件（很快）",
-          "content": [
-            "將從 Discord 收到的電子郵件轉移到 **process@dumpus.app**。準備好後，我們會向您發送鏈接。",
-            "下次見!"
-          ]
-        },
-        "demo": {
-          "title": "演示"
-        }
-      }
+      "title": "提交您的數據包"
     },
     "loading": {
-      "queue": {
-        "title": "您在隊列中！",
-        "why": "爲什麽要排隊？",
-        "whyContent": [
-          "Dumpus 是一項免費服務，我們的服務器無法同時分析多個包。",
-          "這就是為什麼我們要排隊，以確保每個人都可以使用該服務。",
-          "您可以自行託管我們的 API 服務器以避免排隊。"
-        ],
-        "position": "位置",
-        "waitingTime": "預計等待時間為",
-        "useBackend": "使用我自己的後端"
-      },
-      "progress": {
-        "downloading": "下載中",
-        "analyzing": "分析中...",
-        "processed": "處理",
-        "loading": {
-          "title": "我們正在加載您的數據",
-          "description": "請稍等..."
-        },
-        "loadingDemo": {
-          "title": "我們正在加載演示",
-          "description": "請稍等..."
-        }
-      },
       "error": "發生了一個錯誤...",
       "unknownPackageId": "未知的包裹",
-      "unauthorized": "您無權與此包數據進行交互",
-      "invalidLink": "鏈接無效",
-      "unknownError": "出現未知錯誤",
-      "expiredLink": "鏈接已過期"
+      "unknownError": "出現未知錯誤"
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "事情發生了令人驚訝的轉變...這是您的康復之路：",
     "retry": "重試",
-    "report": "透過 GitHub 反饋",
-    "noInternet": "沒有網路連線",
-    "noInternetDescription": "使用 Dumpus 應用程序需要訪問網路。請重新連接到網路以繼續。"
+    "report": "透過 GitHub 反饋"
   },
   "sheerNumbers": "Sheer numbers",
   "mostActiveDMs": "最活躍的私訊",

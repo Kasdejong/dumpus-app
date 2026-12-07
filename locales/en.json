@@ -42,8 +42,8 @@
       "previous": "Previous",
       "trust": "Why should I trust the app?",
       "trustContent": [
-        "Dumpus is 100% open source. You can read the code on [GitHub](https://github.com/Androz2091/dumpus-app), and even host your own server.",
-        "Your package is read and kept on this device. If you still have any questions, feel free to contact us at contact@dumpus.app."
+        "Dumpus is 100% open source. You can read the code on [GitHub](https://github.com/Kasdejong/dumpus-app).",
+        "Your package is processed on this device and isn't uploaded anywhere. The app still loads Discord avatars from Discord's servers. If you have any questions, open an issue on [GitHub](https://github.com/Kasdejong/dumpus-app/issues)."
       ],
       "30DaysDelay": "Keep in mind it can take up to 30 days to receive the email. Be patient!",
       "getData": "How to get my data?",
@@ -67,7 +67,7 @@
       },
       {
         "title": "Can I trust Dumpus?",
-        "description": "This \"Data Package\" is very sensitive. That's why anyone can read our code and see what we do with it (100% open source). Although we offer a free processing server, you can use your own server to keep full control over your data."
+        "description": "This \"Data Package\" is very sensitive. That's why anyone can read our code and see what we do with it (100% open source). Dumpus processes your package on this device: it isn't uploaded anywhere."
       },
       {
         "title": "Share it with your friends!",
@@ -91,29 +91,9 @@
     },
     "access": {
       "title": "Submit your Data Package",
-      "description": "Choose your favorite method.",
-      "method": "Method {{n}}",
-      "noPackageYet": "No package yet?",
+      "description": "Open the package file from Discord's email. It stays on this device.",
       "recommended": "Recommended",
       "methods": {
-        "link": {
-          "title": "Enter your Discord link",
-          "description": "You can get it in the email received from Discord. Copy the link from the button entitled **You can download it here**.",
-          "discordLink": "Discord link",
-          "advanced": "Advanced",
-          "backendURL": "Backend URL",
-          "optional": "optional",
-          "backendURLHint": "Your own hosted open source server URL",
-          "notice": "By proceeding, you agree to our [privacy policy](https://dumpus.app/legal/privacy) and our [terms](https://dumpus.app/legal/terms).",
-          "explore": "Explore!",
-          "errors": {
-            "required": "Required",
-            "url": "Invalid URL",
-            "startWith": "Link must start with {{url}}",
-            "emptyKey": "UPN key can't be empty",
-            "noBackend": "No Dumpus backend answers at this URL"
-          }
-        },
         "file": {
           "title": "Open your package file",
           "description": "Select the `package.zip` you downloaded from Discord's email. Dumpus reads it on this device: the file isn't uploaded.",
@@ -126,56 +106,17 @@
             "notZip": "This isn't a zip file. Select the package.zip from Discord's email, as you downloaded it.",
             "unknown": "Dumpus couldn't read this file. Make sure it's the package.zip from Discord's email.",
             "tryAgain": "Choose another file"
-          }
-        },
-        "email": {
-          "title": "Transfer the email (soon)",
-          "content": [
-            "Transfer the email received from Discord to **process@dumpus.app**. We'll send you a link when it's ready.",
-            "See you soon!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
+          },
+          "notice": "Your package is processed on this device and not uploaded."
         }
       }
     },
     "loading": {
-      "queue": {
-        "title": "You're in the queue!",
-        "why": "Why is there a queue?",
-        "whyContent": [
-          "Dumpus is a free service, and our server can't analyze more than a few packages at the same time.",
-          "That's why we have a queue, to make sure everyone can use the service.",
-          "You can self-host our API server to avoid the queue."
-        ],
-        "position": "position",
-        "waitingTime": "Estimated waiting time is",
-        "useBackend": "Use my own backend"
-      },
-      "progress": {
-        "downloading": "Downloading",
-        "analyzing": "Analyzing",
-        "processing": "Processing",
-        "importing": "Importing",
-        "loading": {
-          "title": "We’re loading your data",
-          "description": "Please wait..."
-        },
-        "loadingDemo": {
-          "title": "We’re loading the demo",
-          "description": "Please wait..."
-        }
-      },
       "error": "An error occurred...",
       "unknownPackageId": "This package is unknown.",
-      "unauthorized": "You are not allowed to interact with this package data.",
-      "invalidLink": "Link invalid.",
+      "packageMissing": "This package is no longer stored on this device. Open its file again to see your stats.",
       "unknownError": "An unknown error occurred.",
-      "expiredLink": "Link expired.",
-      "missingUserData": "Your Discord export is missing your account data. When requesting your data again, tick \"Account\" in the list.",
-      "comeBackLater": "You can close and come back later.",
-      "downloadBlocked": "A Private DNS, an ad blocker or a VPN can block the download. If you use one, turn it off and try again."
+      "missingUserData": "Your Discord export is missing your account data. When requesting your data again, tick \"Account\" in the list."
     }
   },
   "stats": {
@@ -322,12 +263,10 @@
     "contributions": "{{- value}} contributions"
   },
   "error": {
-    "error":"An error occurred...",
+    "error": "An error occurred...",
     "title": "Surprising turn of events... Here is your path to recovery:",
     "retry": "Retry",
-    "report": "Report on GitHub",
-    "noInternet": "No Internet Connection",
-    "noInternetDescription": " Internet access is necessary to use the Dumpus app. Please reconnect to the Internet to continue."
+    "report": "Report on GitHub"
   },
   "sheerNumbers": "Sheer numbers",
   "mostActiveDMs": "Most active DMs",
@@ -505,18 +444,6 @@
     "details": "Stats from your activity, like time on Discord, calls, app opens and reactions, leave out these periods. Messages aren't affected.",
     "days_one": "{{- value}} day with messages",
     "days_other": "{{- value}} days with messages"
-  },
-  "reprocess": {
-    "title": "A newer version can read more from your package",
-    "description": "Dumpus will read it again with the link saved on this device, so there's nothing to paste. Your current stats stay until the new ones are ready.",
-    "update": "Update my stats",
-    "notNow": "Not now",
-    "errors": {
-      "title": "Your stats weren't updated",
-      "expired": "The link from Discord's email has expired, so Dumpus can't read your package again. To get the new stats, request a new export from Discord. Your current stats stay as they are.",
-      "failed": "Dumpus couldn't read your package again. Your current stats stay as they are.",
-      "back": "Back to my stats"
-    }
   },
   "noData": "No data available",
   "noDataTip": "Select another time range to view data",

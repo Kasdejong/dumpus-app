@@ -19,7 +19,7 @@ function GuildCard({
   >[0];
 }) {
   const { t } = useTranslation();
-  const { getGuild } = useWidgetAPI({});
+  const { getGuild } = useWidgetAPI();
 
   const { isSuccess, data } = useQuery({
     queryKey: ["widget", guild.guild_id],

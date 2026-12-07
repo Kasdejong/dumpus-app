@@ -20,10 +20,6 @@
     "shared": {
       "previous": "Anterior",
       "trust": "De ce ar trebui să am încredere în aplicația asta?",
-      "trustContent": [
-        "Dumpus este sursă deschisă 100%. Poți citi codul pe [GitHub](https://github.com/Androz2091/dumpus-app), și chiar să găzduiești propriul server.",
-        "Pachetul tău este citit și păstrat pe acest dispozitiv. Dacă mai aveți întrebări, nu ezitați să ne contactați la contact@dumpus.app."
-      ],
       "30DaysDelay": "Rețineți că poate dura până la 30 de zile pentru a primi e-mailul. Fii răbdător!",
       "getData": "Cum să îmi obțin datele?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord înregistrează fiecare acțiune pe care o efectuați în aplicația sa în „Pachetul de date”. Dumpus analizează acest pachet pentru a genera statistici și informații despre contul tău."
       },
       {
-        "title": "Pot să am încredere în Dumpus?",
-        "description": "Acest „Pachet de date” este foarte sensibil. De aceea oricine poate citi codul nostru și poate vedea ce facem cu el (100% open source). Deși oferim un server de procesare gratuit, poți folosi propriul server pentru a păstra controlul deplin asupra datelor tale."
+        "title": "Pot să am încredere în Dumpus?"
       },
       {
         "title": "Împărtășește-l cu prietenii tăi!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "Trimite Pachetul de Date",
-      "description": "Alegeți metoda preferată.",
-      "method": "Metoda {{n}}",
-      "noPackageYet": "Niciun pachet încă?",
-      "methods": {
-        "link": {
-          "title": "Introdu linkul Discord",
-          "description": "Îl poți obține în e-mailul primit de la Discord. Copiați linkul de pe butonul intitulat **Il puteți descărca aici**.",
-          "discordLink": "Link-ul Discord",
-          "advanced": "Avansat",
-          "backendURL": "Backend URL",
-          "optional": "opțional",
-          "backendURLHint": "Adresa URL a serverului open source găzduit",
-          "notice": "Continuând, sunteți de acord cu [politica noastră de confidențialitate](https://dumpus.app/legal/privacy) și cu [termenii](/termenii).",
-          "explore": "Exploră!",
-          "errors": {
-            "required": "Necesar",
-            "url": "URL invalid",
-            "startWith": "Linkul trebuie să înceapă cu {{url}}",
-            "emptyKey": "Cheia UPN nu poate fi goală"
-          }
-        },
-        "email": {
-          "title": "Transferă e-mailul (în curând)",
-          "content": [
-            "Transferă e-mailul primit de la Discord la **process@dumpus.app**. Îți vom trimite un link când este gata.",
-            "Pe curând!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
-        }
-      }
+      "title": "Trimite Pachetul de Date"
     },
     "loading": {
-      "queue": {
-        "title": "Ești la coadă!",
-        "why": "De ce este o coadă?",
-        "whyContent": [
-          "Dumpus is a free service, and our server can't analyze more than a few packages at the same time.",
-          "That's why we have a queue, to make sure everyone can use the service.",
-          "You can self-host our API server to avoid the queue."
-        ],
-        "position": "poziție",
-        "waitingTime": "Timpul de așteptare estimat este",
-        "useBackend": "Folosește propriul meu backend"
-      },
-      "progress": {
-        "downloading": "Downloading",
-        "analyzing": "Analyzing",
-        "processed": "Processed",
-        "loading": {
-          "title": "We’re loading your data",
-          "description": "Please wait..."
-        },
-        "loadingDemo": {
-          "title": "We’re loading the demo",
-          "description": "Please wait..."
-        }
-      },
       "error": "An error occurred...",
       "unknownPackageId": "This package is unknown.",
-      "unauthorized": "You are not allowed to interact with this package data.",
-      "invalidLink": "Link invalid.",
-      "unknownError": "An unknown error occured.",
-      "expiredLink": "Link expired."
+      "unknownError": "An unknown error occured."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Surprising turn of events... Here is your path to recovery:",
     "retry": "Retry",
-    "report": "Report on GitHub",
-    "noInternet": "No Internet Connection",
-    "noInternetDescription": " Internet access is necessary to use the Dumpus app. Please reconnect to the Internet to continue."
+    "report": "Report on GitHub"
   },
   "sheerNumbers": "Cifre simple",
   "mostActiveDMs": "Cele mai active DM-uri",

@@ -21,10 +21,6 @@ type Package = {
   packageLink: string;
   UPNKey: string;
   dateAdded: string;
-  /** Only on packages saved by older builds. */
-  backendURL?: string;
-  /** The processor major.minor the banner no longer offers a reprocess for. */
-  reprocessDismissedVersion?: string;
   /**
    * "file" for a package read on the device: no link, so nothing to read
    * again from Discord, and `UPNKey` is the key it was stored with.
@@ -37,12 +33,6 @@ type State = {
   timeRange: TimeRange;
   theme: Theme;
   goToOnboardingAccess: boolean;
-  loadingData?: {
-    packageLink: string;
-    backendURL?: string;
-    /** The processor major.minor the banner offered, for a reprocess. */
-    reprocess?: string;
-  };
   packages: Package[];
   selectedID: null | string;
 };
@@ -53,7 +43,6 @@ type Actions = {
   setTimeRange: (v: TimeRange) => void;
   setTheme: (v: Theme) => void;
   setGoToOnboardingAccess: (v: boolean) => void;
-  setLoadingData: (v: State["loadingData"]) => void;
   setPackages: (v: Package[]) => void;
   setSelectedID: (v: string | null) => void;
   setPackage: (id: Package["id"], v: Partial<Package>) => Package | null;
@@ -77,7 +66,6 @@ const initialState: State = {
   timeRange: "lifetime",
   theme: DEFAULT_THEME,
   goToOnboardingAccess: false,
-  loadingData: undefined,
   packages: [],
   selectedID: null,
 };
@@ -106,8 +94,6 @@ export const createConfigSlice: CreateSlice<ConfigSlice> = (set, get) => ({
   setTheme: (v) => set((state) => ({ config: { ...state.config, theme: v } })),
   setGoToOnboardingAccess: (v) =>
     set((state) => ({ config: { ...state.config, goToOnboardingAccess: v } })),
-  setLoadingData: (v) =>
-    set((state) => ({ config: { ...state.config, loadingData: v } })),
   setPackages: (v) =>
     set((state) => ({ config: { ...state.config, packages: v } })),
   setSelectedID: (v) =>

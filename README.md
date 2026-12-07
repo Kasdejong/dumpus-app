@@ -1,5 +1,7 @@
 > **This is a modified fork of [Androz2091/dumpus-app](https://github.com/Androz2091/dumpus-app).**
-> The hosted backend (api.dumpus.app upload/processing and client error reporting) is removed, so the app only processes your Discord data package locally in the browser.
+>
+> This app no longer uses Dumpus's server: it processes your Discord data package on your device. The backend code in [`api/`](api) remains in the repo, but this app doesn't call it.
+>
 > Modified on 2026-12-07 by Kasdejong. Licensed under GPL-3.0 like the original; see [LICENSE](LICENSE).
 
 <p align="center">
@@ -47,20 +49,21 @@ The screenshots and cards show a made-up account.
 
 ## Your data
 
-- You paste the link from Discord's email. Our server downloads the package, turns it into a database with [`dumpus-processor`](processor) in about 4 seconds (15 for a large package), and deletes the zip.
-- It stores that database encrypted with a key from your link, and deletes the link once processing starts, so what it keeps can't be read without your link. The app decrypts it on your device.
-- Or you open the zip itself, which never leaves your device: the app turns it into the same database, and our server keeps it encrypted the same way, with a key made on your device.
-- **Delete current package** in the settings deletes it from your device and from our server. Encrypted copies are deleted after 90 days anyway.
-- It's all open source, and you can [run your own server](api/README.md#self-hosting).
+- You open the `package.zip` from Discord's email. The app turns it into a database with [`dumpus-processor`](processor), on your device, and keeps it there. The package isn't uploaded.
+- The app still loads Discord avatars from `cdn.discordapp.com`, with URLs built from the user IDs in your package, and a build may include an optional analytics script.
+- **Delete current package** in the settings deletes it from your device.
+- It's all open source.
 
 ## In this repo
 
-| Folder                                                                         | What it is                                                                      |
-| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [`src/`](src), [`android/`](android), [`ios/`](ios), [`src-tauri/`](src-tauri) | The app, in Next.js, with Capacitor for Android and iOS and Tauri on desktop    |
-| [`api/`](api)                                                                  | The API that queues packages and hands out their encrypted databases, in Python |
-| [`processor/`](processor)                                                      | `dumpus-processor`, which turns a package into the app's database, in Go        |
-| [`landing/`](landing)                                                          | [dumpus.app](https://dumpus.app), the website                                   |
+| Folder                                                                         | What it is                                                                   |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| [`src/`](src), [`android/`](android), [`ios/`](ios), [`src-tauri/`](src-tauri) | The app, in Next.js, with Capacitor for Android and iOS and Tauri on desktop |
+| [`api/`](api)                                                                  | Upstream's API that queues packages, in Python; this app doesn't use it      |
+| [`processor/`](processor)                                                      | `dumpus-processor`, which turns a package into the app's database, in Go     |
+| [`landing/`](landing)                                                          | [dumpus.app](https://dumpus.app), the website                                |
+
+[`landing/`](landing) is upstream's marketing site, and the App Store, Google Play and web app links above lead to upstream's hosted builds.
 
 ## Contributing
 

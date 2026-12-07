@@ -15,7 +15,7 @@ export type Props = Omit<
   rightSlot?: React.ReactNode;
   rightIcon?: Icon;
   title: string | React.JSX.Element;
-  description: string;
+  description?: string;
   reverseTexts?: boolean;
   href?: React.ComponentProps<typeof Link>["href"];
   disabled?: boolean;
@@ -70,9 +70,11 @@ export default function DetailCard({
         <div className="line-clamp-1 overflow-hidden font-semibold break-all text-ellipsis text-white">
           {title}
         </div>
-        <div className="line-clamp-1 overflow-hidden text-sm break-all text-ellipsis">
-          {description}
-        </div>
+        {description && (
+          <div className="line-clamp-1 overflow-hidden text-sm break-all text-ellipsis">
+            {description}
+          </div>
+        )}
       </div>
       {rightSlot ||
         (RightIcon && (

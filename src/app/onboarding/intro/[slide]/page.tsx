@@ -11,14 +11,14 @@ export default function Page() {
   const { t } = useTranslation();
 
   const index = Number(slide) - 1;
-  const slideData = {
-    ...(t(`onboarding.slides.${index}`, {
-      returnObjects: true,
-      defaultValue: "",
-    }) as unknown as { title: string; description: string }),
-    ...SLIDES[index],
-  };
-  const { image, title, description } = slideData;
+  // Per key, so a locale missing one string falls back to English for it alone.
+  const title = t(`onboarding.slides.${index}.title`, {
+    defaultValue: "",
+  }) as string;
+  const description = t(`onboarding.slides.${index}.description`, {
+    defaultValue: "",
+  }) as string;
+  const image = SLIDES[index]?.image ?? "";
 
   return (
     <div className="flex flex-col items-center space-y-4 text-center">

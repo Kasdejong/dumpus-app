@@ -41,10 +41,6 @@
     "shared": {
       "previous": "戻る",
       "trust": "このアプリは信頼できる？",
-      "trustContent": [
-        "Dumpusは100%オープンソースです。[GitHub](https://github.com/Androz2091/dumpus-app)でコードを読めるほか、自分のサーバーでホストすることもできます。",
-        "パッケージはこのデバイス上で読み込まれ、このデバイスに保存されます。ほかにご質問があれば、contact@dumpus.appまでお気軽にお問い合わせください。"
-      ],
       "30DaysDelay": "メールが届くまで最大30日かかることがあります。気長にお待ちください！",
       "getData": "データの入手方法は？",
       "gotIt": "わかった！"
@@ -66,8 +62,7 @@
         "description": "Discordは、アプリ上でのあなたの操作をすべて「データパッケージ」に記録しています。Dumpusはこのパッケージを分析して、アカウントの統計や情報を作成します。"
       },
       {
-        "title": "Dumpusは信頼できる？",
-        "description": "「データパッケージ」はとても機密性の高いデータです。だからこそ、誰でもコードを読んで、私たちがデータをどう扱っているか確認できます（100%オープンソース）。無料の処理サーバーも用意していますが、自分のサーバーを使えばデータを完全に管理できます。"
+        "title": "Dumpusは信頼できる？"
       },
       {
         "title": "友達とシェアしよう！",
@@ -89,76 +84,13 @@
       }
     },
     "access": {
-      "title": "データパッケージを送信",
-      "description": "お好きな方法を選んでください。",
-      "method": "方法{{n}}",
-      "noPackageYet": "まだパッケージがない？",
-      "methods": {
-        "link": {
-          "title": "Discordのリンクを入力",
-          "description": "Discordから届いたメールに記載されています。**こちらからダウンロードできます**というボタンのリンクをコピーしてください。",
-          "discordLink": "Discordのリンク",
-          "advanced": "詳細設定",
-          "backendURL": "バックエンドURL",
-          "optional": "任意",
-          "backendURLHint": "自分でホストしているオープンソースサーバーのURL",
-          "notice": "続行すると、[プライバシーポリシー](https://dumpus.app/legal/privacy)と[利用規約](https://dumpus.app/legal/terms)に同意したものとみなされます。",
-          "explore": "見てみよう！",
-          "errors": {
-            "required": "必須項目です",
-            "url": "URLが正しくありません",
-            "startWith": "リンクは{{url}}で始まる必要があります",
-            "emptyKey": "UPNキーが空です",
-            "noBackend": "このURLで応答するDumpusバックエンドがありません"
-          }
-        },
-        "email": {
-          "title": "メールを転送（近日公開）",
-          "content": [
-            "Discordから届いたメールを**process@dumpus.app**に転送してください。準備ができたらリンクをお送りします。",
-            "またね！"
-          ]
-        },
-        "demo": {
-          "title": "デモ"
-        }
-      }
+      "title": "データパッケージを送信"
     },
     "loading": {
-      "queue": {
-        "title": "順番待ちに入りました！",
-        "why": "なぜ順番待ちがあるの？",
-        "whyContent": [
-          "Dumpusは無料のサービスなので、サーバーは一度に数件のパッケージしか分析できません。",
-          "そのため、誰もがサービスを使えるように順番待ちを設けています。",
-          "APIサーバーをセルフホストすれば、順番待ちなしで使えます。"
-        ],
-        "position": "現在の順番",
-        "waitingTime": "予想待ち時間",
-        "useBackend": "自分のバックエンドを使う"
-      },
-      "progress": {
-        "downloading": "ダウンロード中",
-        "analyzing": "分析中",
-        "processing": "処理中",
-        "importing": "インポート中",
-        "loading": {
-          "title": "データを読み込んでいます",
-          "description": "しばらくお待ちください..."
-        },
-        "loadingDemo": {
-          "title": "デモを読み込んでいます",
-          "description": "しばらくお待ちください..."
-        }
-      },
       "error": "エラーが発生しました...",
       "unknownPackageId": "不明なパッケージです。",
-      "unauthorized": "このパッケージのデータにアクセスする権限がありません。",
-      "invalidLink": "リンクが無効です。",
       "unknownError": "不明なエラーが発生しました。",
-      "expiredLink": "リンクの有効期限が切れています。",
-      "missingUserData": "Discordのエクスポートにユーザーデータが含まれていません。もう一度データをリクエストするときは、「ユーザーデータ」にチェックを入れてください。",
-      "comeBackLater": "アプリを閉じて、あとで戻ってきても大丈夫です。"
+      "missingUserData": "Discordのエクスポートにユーザーデータが含まれていません。もう一度データをリクエストするときは、「ユーザーデータ」にチェックを入れてください。"
     }
   },
   "stats": {
@@ -303,9 +235,7 @@
     "error": "エラーが発生しました...",
     "title": "予想外の事態です...解決方法はこちら：",
     "retry": "再試行",
-    "report": "GitHubで報告",
-    "noInternet": "インターネットに接続されていません",
-    "noInternetDescription": "Dumpusアプリを使うにはインターネット接続が必要です。インターネットに再接続してください。"
+    "report": "GitHubで報告"
   },
   "sheerNumbers": "数字で見る",
   "mostActiveDMs": "よく話すDM",

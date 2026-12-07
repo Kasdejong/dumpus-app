@@ -20,10 +20,6 @@
     "shared": {
       "previous": "Tilbake",
       "trust": "Hvorfor skal jeg stole på appen?",
-      "trustContent": [
-        "Dumpus er 100% åpen kildekode. Du kan lese gjennom koden på [GitHub](https://github.com/Androz2091/dumpus-app), og til og med kjøre din egen server.",
-        "Pakken din leses og lagres på denne enheten. Hvis du uansett har noen spørsmål, ta gjerne kontakt med oss på contact@dumpus.app."
-      ],
       "30DaysDelay": "Husk at det kan ta opptil 30 dager å motta e-posten. Vær tolmodig!",
       "getData": "Hvordan skaffer jeg datapakken?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord registrerer hver handling du utfører på appen deres i \"Datapakken\". Dumpus analyserer denne pakken for å generere statistikk og informasjon om kontoen din."
       },
       {
-        "title": "Kan jeg stole på Dumpus?",
-        "description": "Denne \"Datapakken\" inneholder sensitiv informasjon. Derfor kan hvem som helst kan lese kildekoden vår og se hva vi gjør med den (100% åpen kildekode). Selv om vi tilbyr en gratis behandlingsserver, kan du bruke din egen server for å få full kontroll over dataene dine."
+        "title": "Kan jeg stole på Dumpus?"
       },
       {
         "title": "Del det med vennene dine!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "Last opp datapakken din",
-      "description": "Velg din foretrukkede metode.",
-      "method": "Metode {{n}}",
-      "noPackageYet": "Ingen datapakke enda?",
-      "methods": {
-        "link": {
-          "title": "Skriv inn din Discord-lenke",
-          "description": "Du kan skaffe den fra e-posten som er mottatt fra Discord. Kopier lenken fra knappen som sier \"Du kan laste den ned her\".",
-          "discordLink": "Discord-lenke",
-          "advanced": "Avansert",
-          "backendURL": "Backend-URL",
-          "optional": "valgfritt",
-          "backendURLHint": "Din egen server-URL for åpen kildekode",
-          "notice": "Ved å fortsette, godtar du våre [retningslinjer for personvern](https://dumpus.app/legal/privacy) og [vilkår](https://dumpus.app/legal/terms).",
-          "explore": "Utforsk!",
-          "errors": {
-            "required": "Påkrevd",
-            "url": "Ugyldig URL",
-            "startWith": "Lenken må starte med {{url}}",
-            "emptyKey": "UPN-nøkkel kan ikke være tom"
-          }
-        },
-        "email": {
-          "title": "Overfør e-posten (snart)",
-          "content": [
-            "Overfør e-posten mottatt fra Discord til **process@dumpus.app**. Vi sender deg en lenke når den er klar.",
-            "Ses snart!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
-        }
-      }
+      "title": "Last opp datapakken din"
     },
     "loading": {
-      "queue": {
-        "title": "Du er i køen!",
-        "why": "Hvorfor er det en kø?",
-        "whyContent": [
-          "Dumpus er en gratis tjeneste, og vår server kan ikke analysere mer enn noen få datapakker samtidig.",
-          "Derfor har vi en kø for å sikre at alle kan bruke tjenesten.",
-          "Du kan sette opp en egen API-server for å unngå køen."
-        ],
-        "position": "posisjon",
-        "waitingTime": "Anslått ventetid er",
-        "useBackend": "Bruk min egen server"
-      },
-      "progress": {
-        "downloading": "Laster ned",
-        "analyzing": "Analyserer",
-        "processed": "Behandlet",
-        "loading": {
-          "title": "Vi laster inn dine data",
-          "description": "Vennligst vent..."
-        },
-        "loadingDemo": {
-          "title": "Vi laster ned demoen",
-          "description": "Vennligst vent..."
-        }
-      },
       "error": "En feil oppstod...",
       "unknownPackageId": "Denne pakken er ukjent.",
-      "unauthorized": "Du har ikke tillatelse til å utføre handlinger med disse pakkedataene.",
-      "invalidLink": "Lenken er ugyldig.",
-      "unknownError": "En ukjent feil oppstod.",
-      "expiredLink": "Lenken har utløpt."
+      "unknownError": "En ukjent feil oppstod."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Overraskende rekke hendelser... Her er din vei til å gjenopprette:",
     "retry": "Retry",
-    "report": "Rapporter på GitHub",
-    "noInternet": "Ingen internettforbindelse",
-    "noInternetDescription": " Internett-tilgang er nødvendig for å bruke Dumpus appen. Vennligst koble til internett på nytt for å fortsette."
+    "report": "Rapporter på GitHub"
   },
   "sheerNumbers": "Rene tall",
   "mostActiveDMs": "Mest aktive direktemeldinger",

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { initI18next } from "~/i18n";
 import { fallbackLocale } from "~/i18n/settings";
 import { generateSEO } from "~/utils/seo";
-import ConnectivityHandler from "./_components/ConnectivityHandler";
 import PageStructure from "./_components/PageStructure";
 import "./_css/globals.css";
 import Providers from "./providers";
@@ -29,12 +28,10 @@ export default function RootLayout({
   return (
     <Providers>
       <PageStructure>
-        <ConnectivityHandler>
-          <LoadingScreen>
-            {children}
-            <InAppPurchasesDialog />
-          </LoadingScreen>
-        </ConnectivityHandler>
+        <LoadingScreen>
+          {children}
+          <InAppPurchasesDialog />
+        </LoadingScreen>
       </PageStructure>
     </Providers>
   );

@@ -20,10 +20,6 @@
     "shared": {
       "previous": "Precedente",
       "trust": "Perché dovrei fidarmi dell'app?",
-      "trustContent": [
-        "Dumpus è 100% open source. Puoi leggere il codice su [GitHub](https://github.com/Androz2091/dumpus-app) e persino hostare il tuo server.",
-        "Il tuo pacchetto viene letto e conservato su questo dispositivo. Se hai ancora domande, non esitare a contattarci a contact@dumpus.app."
-      ],
       "30DaysDelay": "Tieni a mente che può richiedere fino a 30 giorni ricevere l'email. Sii paziente!",
       "getData": "Come ottenere i miei dati?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord registra ogni azione che esegui sulla loro app nel tuo \"Pacchetto dati\". Dumpus analizza questo pacchetto per generare statistiche e informazioni sul tuo account."
       },
       {
-        "title": "Posso fidarmi di Dumpus?",
-        "description": "Questo \"pacchetto dati\" è molto sensibile. Ecco perché chiunque può leggere il nostro codice e vedere cosa facciamo con esso (100% open source). Anche se offriamo un server di elaborazione gratuito, è possibile utilizzare il proprio server per mantenere il pieno controllo dei dati."
+        "title": "Posso fidarmi di Dumpus?"
       },
       {
         "title": "Condividilo con i tuoi amici!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "Invia il tuo Pacchetto Dati",
-      "description": "Scegli il tuo metodo preferito.",
-      "method": "Metodo {{n}}",
-      "noPackageYet": "Non hai ancora un pacchetto?",
-      "methods": {
-        "link": {
-          "title": "Inserisci il tuo link Discord",
-          "description": "Puoi ottenerlo nell'email ricevuta da Discord. Copia il link dal pulsante dal titolo **Puoi scaricarlo qui**.",
-          "discordLink": "Link Discord",
-          "advanced": "Avanzato",
-          "backendURL": "URL Backend",
-          "optional": "opzionale",
-          "backendURLHint": "L'URL del tuo server open source hostato",
-          "notice": "Procedendo, accetti la nostra [politica sulla riservatezza](https://dumpus.app/legal/privacy) e i nostri [termini](https://dumpus.app/legal/terms).",
-          "explore": "Esplora!",
-          "errors": {
-            "required": "Richiesto",
-            "url": "URL non valido",
-            "startWith": "Il link deve iniziare con {{url}}",
-            "emptyKey": "La chiave UPN non può essere vuota"
-          }
-        },
-        "email": {
-          "title": "Trasferisci l'email (prossimamente)",
-          "content": [
-            "Trasferisci l'email ricevuta da Discord a **process@dumpus.app**. Ti invieremo un link quando sarà pronto.",
-            "A presto!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
-        }
-      }
+      "title": "Invia il tuo Pacchetto Dati"
     },
     "loading": {
-      "queue": {
-        "title": "Sei in coda!",
-        "why": "Perché c'è una coda?",
-        "whyContent": [
-          "Dumpus è un servizio gratis, e il nostro server non può analizzare più di alcuni pacchetti allo stesso tempo.",
-          "Ecco perché abbiamo una coda, per fare in modo che tutti possano utilizzare il servizio.",
-          "Puoi self-hostare il nostro server API per evitare la coda."
-        ],
-        "position": "posizione",
-        "waitingTime": "Il tempo di attesa stimato è",
-        "useBackend": "Usa il mio backend"
-      },
-      "progress": {
-        "downloading": "Download in corso...",
-        "analyzing": "Analizzando...",
-        "processed": "Processato",
-        "loading": {
-          "title": "Stiamo caricando i tuoi dati",
-          "description": "Attendere prego..."
-        },
-        "loadingDemo": {
-          "title": "Stiamo caricando la demo",
-          "description": "Attendere prego..."
-        }
-      },
       "error": "Si è verificato un errore...",
       "unknownPackageId": "Questo pacchetto è sconosciuto.",
-      "unauthorized": "Non hai il permesso di interagire con questo pacchetto dati.",
-      "invalidLink": "Link non valido.",
-      "unknownError": "Si è verificato un errore imprevisto.",
-      "expiredLink": "Link scaduto."
+      "unknownError": "Si è verificato un errore imprevisto."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Girata sorprendente degli eventi... Ecco il tuo percorso di recupero:",
     "retry": "Retry",
-    "report": "Segnala su GitHub",
-    "noInternet": "Nessuna Connessione a Internet",
-    "noInternetDescription": " L'accesso a Internet è necessario per utilizzare l'app Dumpus. Si prega di riconnettersi a Internet per continuare."
+    "report": "Segnala su GitHub"
   },
   "sheerNumbers": "Numeri puri",
   "mostActiveDMs": "DM più attivi",

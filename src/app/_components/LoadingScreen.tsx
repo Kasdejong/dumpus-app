@@ -29,11 +29,10 @@ export default function LoadingScreen({
   const pathname = usePathname() || "/";
   const router = useRouter();
 
-  const [selectedID, goToOnboardingAccess, loadingData, db] = useAppStore(
+  const [selectedID, goToOnboardingAccess, db] = useAppStore(
     useShallow(({ config, database }) => [
       config.selectedID,
       config.goToOnboardingAccess,
-      config.loadingData,
       database.db,
     ]),
   );
@@ -53,16 +52,7 @@ export default function LoadingScreen({
       if (pathname.startsWith("/onboarding/")) {
         logger.info("onboarding");
 
-        if (!!loadingData) {
-          logger.info("go to loading");
-
-          const { packageLink, backendURL, reprocess } = loadingData;
-          pathname = `/onboarding/loading/?packageLink=${encodeURIComponent(
-            packageLink,
-          )}&backendURL=${encodeURIComponent(backendURL || "")}${
-            reprocess ? `&reprocess=${encodeURIComponent(reprocess)}` : ""
-          }`;
-        } else if (goToOnboardingAccess) {
+        if (goToOnboardingAccess) {
           logger.info("go to access");
 
           pathname = "/onboarding/access";
@@ -120,7 +110,7 @@ export default function LoadingScreen({
             {
               STORAGE_FULL: t("settings.actions.notEnoughStorage.description"),
               UNKNOWN_PACKAGE_ID: t("onboarding.loading.unknownPackageId"),
-              UNAUTHORIZED: t("onboarding.loading.unauthorized"),
+              PACKAGE_MISSING: t("onboarding.loading.packageMissing"),
               UNKNOWN_ERROR: t("onboarding.loading.unknownError"),
             }[loadErrorCode(failure)]
           }

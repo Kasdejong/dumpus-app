@@ -1,77 +1,8 @@
 "use client";
 
-import { useTranslation } from "~/i18n/client";
-import Error from "./_components/Error";
-import ProcessLoading from "./_components/ProcessLoading";
-import Progress from "./_components/Progress";
-import QueueDisplay from "./_components/QueueDisplay";
-import ReprocessError from "./_components/ReprocessError";
-import useLogic from "./_hooks/use-logic";
+import { Redirect } from "~/i18n/redirect";
 
-function Wrapper({ children }: { children: React.ReactNode }) {
-  const { t } = useTranslation();
-
-  return (
-    <div className="flex flex-col items-center space-y-4">
-      <span className="inline-flex h-16 w-16 animate-spin-slow rounded-full border-8 border-dotted border-brand-300"></span>
-      {children}
-      <p className="text-gray-400">{t("onboarding.loading.comeBackLater")}</p>
-    </div>
-  );
-}
-
+// Kept so the static export still writes this path: the file is the only way in.
 export default function Page() {
-  const { t } = useTranslation();
-
-  const { process, status, data, error, failure, reprocess } = useLogic();
-
-  if (error && reprocess) {
-    return <ReprocessError error={error} failure={failure} />;
-  }
-
-  if (error) {
-    return (
-      <Error
-        error={
-          {
-            UNKNOWN_PACKAGE_ID: t("onboarding.loading.unknownPackageId"),
-            UNAUTHORIZED: t("onboarding.loading.unauthorized"),
-            INVALID_LINK: t("onboarding.loading.invalidLink"),
-            UNKNOWN_ERROR: t("onboarding.loading.unknownError"),
-            EXPIRED_LINK: t("onboarding.loading.expiredLink"),
-            MISSING_USER_DATA: t("onboarding.loading.missingUserData"),
-            STORAGE_FULL: t("settings.actions.notEnoughStorage.description"),
-            // Only a reprocess gets it, and that's handled above.
-            ALREADY_REPROCESSED: t("onboarding.loading.unknownError"),
-          }[error]
-        }
-        url="/onboarding/access/link/"
-        failure={failure}
-      />
-    );
-  }
-
-  if (!process.data || !status.data) {
-    return (
-      <Wrapper>
-        <ProcessLoading />
-      </Wrapper>
-    );
-  }
-
-  if (status.data.processingStep === "LOCKED") {
-    return (
-      <Wrapper>
-        <QueueDisplay
-          position={status.data.processingQueuePosition.standardQueueUser}
-        />
-      </Wrapper>
-    );
-  }
-
-  return (
-    <Wrapper>
-      <Progress data={status.data} importing={data.status === "success"} />
-    </Wrapper>
-  );
+  return <Redirect to="/onboarding/access/" />;
 }

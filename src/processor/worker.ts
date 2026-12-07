@@ -130,7 +130,7 @@ declare const Go: new () => {
               statement.run(row);
             } catch (err) {
               statement.reset();
-              // As on the server, a row the schema refuses is left out.
+              // A row the schema refuses is left out and counted.
               if (!/constraint failed/i.test(String(err))) throw err;
               dropped[table] = (dropped[table] ?? 0) + 1;
             }

@@ -2,7 +2,7 @@
 
 import { WidgetAPIGuildResponse } from "~/types/widget-api";
 
-export default function useWidgetAPI(_options: { baseURL?: string }) {
+export default function useWidgetAPI() {
   // The local build never asks the widget API, so no server is found.
   async function getGuild(_guild: {
     id: string;

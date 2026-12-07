@@ -1,48 +1,25 @@
 "use client";
 
 import { ChevronRightIcon } from "@heroicons/react/24/solid";
-import { type TypeOptions } from "i18next";
 import { useId } from "react";
 import DetailCard from "~/components/data/DetailCard";
 import { useTranslation } from "~/i18n/client";
-import { fallbackLocale } from "~/i18n/settings";
 
-// The method to start with: from a link, the server reads the package, not the
-// phone, and can read it again for a reprocess.
-const RECOMMENDED = "link";
+// The package file, read on this device, is the only way in.
+const methods = ["file"] as const;
+const RECOMMENDED = "file";
 
 export default function Methods() {
   const { t } = useTranslation();
   const recommendedID = useId();
 
-  // English's methods, each read on its own: a language's `methods` object,
-  // read whole, has only the methods it was translated with.
-  const english = t("onboarding.access.methods", {
-    returnObjects: true,
-    lng: fallbackLocale,
-  });
-  const methods = (
-    Object.keys(
-      english,
-    ) as (keyof TypeOptions["resources"]["translation"]["onboarding"]["access"]["methods"])[]
-  ).map((key) => ({
-    key,
-    title: t(`onboarding.access.methods.${key}.title`),
-    href: `/onboarding/access/${key}`,
-  }));
-
   return (
     <div className="grid w-full grid-cols-1 gap-2">
-      {methods.map(({ key, title, href }, i) => (
+      {methods.map((key) => (
         <div key={key} className="relative">
           <DetailCard
-            href={href}
-            title={title}
-            description={
-              key === "demo"
-                ? t("onboarding.access.noPackageYet")
-                : t("onboarding.access.method", { n: i + 1 })
-            }
+            href={`/onboarding/access/${key}`}
+            title={t(`onboarding.access.methods.${key}.title`)}
             reverseTexts
             rightIcon={ChevronRightIcon}
             className={

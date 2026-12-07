@@ -20,10 +20,6 @@
     "shared": {
       "previous": "Poprzedni",
       "trust": "Dlaczego mam ufać aplikacji?",
-      "trustContent": [
-        "Dumpus jest w 100% otwartym oprogramowaniem. Możesz sprawdzić kod na [GitHub](https://github.com/Androz2091/dumpus-app), a nawet stworzyć swój własny serwer.",
-        "Twoja paczka jest odczytywana i przechowywana na tym urządzeniu. Jeśli masz jakieś pytania, skontaktuj się z nami pod adresem contact@dumpus.app."
-      ],
       "30DaysDelay": "Pamiętaj, że otrzymanie wiadomości e-mail może zająć do 30 dni. Bądź cierpliwy!",
       "getData": "Jak uzyskać moje dane?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord zapisuje każdą akcję, którą wykonujesz w swojej aplikacji w \"Pakiecie danych\". Dumpus analizuje ten pakiet, aby wygenerować statystyki i informacje o Twoim koncie."
       },
       {
-        "title": "Czy mogę zaufać Dumpusowi?",
-        "description": "Ten \"Pakiet danych\" jest bardzo wrażliwy. Dlatego każdy może przeczytać nasz kod i zobaczyć, co z nim robimy (100% open source). Chociaż oferujemy bezpłatny serwer przetwarzania, możesz użyć własnego serwera, aby zachować pełną kontrolę nad swoimi danymi."
+        "title": "Czy mogę zaufać Dumpusowi?"
       },
       {
         "title": "Udostępnij to swoim znajomym!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "Prześlij swój pakiet danych",
-      "description": "Wybierz swoją ulubioną metodę",
-      "method": "Metoda {{n}}",
-      "noPackageYet": "Brak pakietu?",
-      "methods": {
-        "link": {
-          "title": "Wpisz swój link do Discorda",
-          "description": "Możesz otrzymać go w wiadomości e-mail otrzymanej od Discorda. Skopiuj link z przycisku nazwanego **Możesz go pobrać tutaj**.",
-          "discordLink": "Link do Discorda",
-          "advanced": "Zaawansowane",
-          "backendURL": "Adres URL backendu",
-          "optional": " (opcjonalnie)",
-          "backendURLHint": "Twój własny adres URL otwartego serwera",
-          "notice": "Kontynuując, zgadzasz się na naszą [politykę prywatności](https://dumpus.app/legal/privacy) i nasze [warunki](https://dumpus.app/legal/terms).",
-          "explore": "Odkrywaj",
-          "errors": {
-            "required": "Wymagane",
-            "url": "Nieprawidłowy adres URL",
-            "startWith": "Link musi zaczynać się od {{url}}",
-            "emptyKey": "Klucz UPN nie może być pusty"
-          }
-        },
-        "email": {
-          "title": "Przenieś e-mail (wkrótce)",
-          "content": [
-            "Przenieś wiadomość e-mail otrzymaną od Discorda na **process@dumpus.app**. Wyślemy Ci link, gdy będzie gotowy.",
-            "Do zobaczenia wkrótce!"
-          ]
-        },
-        "demo": {
-          "title": "Wersja demonstracyjna"
-        }
-      }
+      "title": "Prześlij swój pakiet danych"
     },
     "loading": {
-      "queue": {
-        "title": "Jesteś w kolejce!",
-        "why": "Czemu jest kolejka?",
-        "whyContent": [
-          "Dumpus jest darmową usługą i nasz serwer nie może analizować więcej niż kilku pakietów jednocześnie.",
-          "Dlatego mamy kolejkę, aby upewnić się, że wszyscy mogą korzystać z tej usługi.",
-          "Możesz samodzielnie hostować nasz serwer API, aby pominąć kolejkę."
-        ],
-        "position": "pozycja",
-        "waitingTime": "Szacowany czas oczekiwania",
-        "useBackend": "Użyj własnego backendu"
-      },
-      "progress": {
-        "downloading": "Pobieranie",
-        "analyzing": "Analizowanie",
-        "processed": "Przetworzono",
-        "loading": {
-          "title": "Wczytujemy Twoje dane",
-          "description": "Proszę czekać..."
-        },
-        "loadingDemo": {
-          "title": "Wczytujemy demo",
-          "description": "Proszę czekać..."
-        }
-      },
       "error": "Wystąpił błąd...",
       "unknownPackageId": "Ten pakiet jest nieznany.",
-      "unauthorized": "Nie masz uprawnień, aby wchodzić w interakcje z tym pakietem.",
-      "invalidLink": "Link jest nieprawidłowy.",
-      "unknownError": "Wystąpił nieznany błąd.",
-      "expiredLink": "Link wygasł."
+      "unknownError": "Wystąpił nieznany błąd."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Nieoczekiwany obrót wydarzeń... Oto droga do odzyskania:",
     "retry": "Powtórz",
-    "report": "Zgłoś błąd na GitHub",
-    "noInternet": "Brak połączenia z Internetem",
-    "noInternetDescription": " Dostęp do Internetu jest niezbędny, aby korzystać z aplikacji Dumpus. Połącz się ponownie z Internetem, aby kontynuować."
+    "report": "Zgłoś błąd na GitHub"
   },
   "sheerNumbers": "Numery skrzynek",
   "mostActiveDMs": "Najbardziej aktywni użytkownicy",

@@ -4,7 +4,12 @@ import { buildPackageZip } from "./package-zip";
 
 export { expect };
 
-export const test = base.extend<{ api: FakeApi }>({
+export const test = base.extend<{
+  api: FakeApi;
+  /** Console errors a test expects, matched by text; any other still fails it. */
+  expectedConsoleErrors: RegExp[];
+}>({
+  expectedConsoleErrors: [[], { option: true }],
   api: async ({ context }, use) => {
     const api = new FakeApi();
     await api.install(context);
@@ -13,11 +18,12 @@ export const test = base.extend<{ api: FakeApi }>({
     expect(api.unexpected, "requests to unmocked hosts").toEqual([]);
   },
   // Depends on `api` so the mocks are in place before the first navigation.
-  page: async ({ page, api }, use) => {
+  page: async ({ page, api, expectedConsoleErrors }, use) => {
     const errors: string[] = [];
     page.on("pageerror", (error) => errors.push(error.stack ?? `${error}`));
     page.on("console", (message) => {
       if (message.type() !== "error") return;
+      if (expectedConsoleErrors.some((re) => re.test(message.text()))) return;
       errors.push(`${message.text()} (${message.location().url})`);
     });
     await use(page);

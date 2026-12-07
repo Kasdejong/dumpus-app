@@ -20,10 +20,6 @@
     "shared": {
       "previous": "Previous",
       "trust": "Why should I trust the app?",
-      "trustContent": [
-        "Dumpus is 100% open source. You can read the code on [GitHub](https://github.com/Androz2091/dumpus-app), and even host your own server.",
-        "Your package is read and kept on this device. If you still have any questions, feel free to contact us at contact@dumpus.app."
-      ],
       "30DaysDelay": "Keep in mind it can take up to 30 days to receive the email. Be patient!",
       "getData": "How to get my data?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord records every action you perform on their app in your \"Data Package\". Dumpus analyzes this package to generate statistics and information about your account."
       },
       {
-        "title": "Can I trust Dumpus?",
-        "description": "This \"Data Package\" is very sensitive. That's why anyone can read our code and see what we do with it (100% open source). Although we offer a free processing server, you can use your own server to keep full control over your data."
+        "title": "Can I trust Dumpus?"
       },
       {
         "title": "Share it with your friends!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "Submit your Data Package",
-      "description": "Choose your favorite method.",
-      "method": "Method {{n}}",
-      "noPackageYet": "No package yet?",
-      "methods": {
-        "link": {
-          "title": "Enter your Discord link",
-          "description": "You can get it in the email received from Discord. Copy the link from the button entitled **You can download it here**.",
-          "discordLink": "Discord link",
-          "advanced": "Advanced",
-          "backendURL": "Backend URL",
-          "optional": "optional",
-          "backendURLHint": "Your own hosted open source server URL",
-          "notice": "By proceeding, you agree to our [privacy policy](https://dumpus.app/legal/privacy) and our [terms](https://dumpus.app/legal/terms).",
-          "explore": "Explore!",
-          "errors": {
-            "required": "Required",
-            "url": "Invalid URL",
-            "startWith": "Link must start with {{url}}",
-            "emptyKey": "UPN key can't be empty"
-          }
-        },
-        "email": {
-          "title": "Transfer the email (soon)",
-          "content": [
-            "Transfer the email received from Discord to **process@dumpus.app**. We'll send you a link when it's ready.",
-            "See you soon!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
-        }
-      }
+      "title": "Submit your Data Package"
     },
     "loading": {
-      "queue": {
-        "title": "You're in the queue!",
-        "why": "Why is there a queue?",
-        "whyContent": [
-          "Dumpus is a free service, and our server can't analyze more than a few packages at the same time.",
-          "That's why we have a queue, to make sure everyone can use the service.",
-          "You can self-host our API server to avoid the queue."
-        ],
-        "position": "position",
-        "waitingTime": "Estimated waiting time is",
-        "useBackend": "Use my own backend"
-      },
-      "progress": {
-        "downloading": "Downloading",
-        "analyzing": "Analyzing",
-        "processed": "Processed",
-        "loading": {
-          "title": "We’re loading your data",
-          "description": "Please wait..."
-        },
-        "loadingDemo": {
-          "title": "We’re loading the demo",
-          "description": "Please wait..."
-        }
-      },
       "error": "An error occurred...",
       "unknownPackageId": "This package is unknown.",
-      "unauthorized": "You are not allowed to interact with this package data.",
-      "invalidLink": "Link invalid.",
-      "unknownError": "An unknown error occured.",
-      "expiredLink": "Link expired."
+      "unknownError": "An unknown error occured."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Surprising turn of events... Here is your path to recovery:",
     "retry": "Retry",
-    "report": "Report on GitHub",
-    "noInternet": "No Internet Connection",
-    "noInternetDescription": " Internet access is necessary to use the Dumpus app. Please reconnect to the Internet to continue."
+    "report": "Report on GitHub"
   },
   "sheerNumbers": "Sheer numbers",
   "mostActiveDMs": "Most active DMs",

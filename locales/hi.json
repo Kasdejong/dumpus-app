@@ -20,10 +20,6 @@
     "shared": {
       "previous": "पिछला",
       "trust": "मुझे इस ऐप पर भरोसा क्यों करना चाहिए?",
-      "trustContent": [
-        "डंपस 100% खुला स्रोत है। आप [GitHub](https://github.com/Androz2091/dumpus-app) पर कोड पढ़ सकते हैं और अपना स्वयं का सर्वर भी होस्ट कर सकते हैं।",
-        "आपका पैकेज इसी डिवाइस पर पढ़ा और रखा जाता है। यदि आपके पास अभी भी कोई प्रश्न है, तो बेझिझक हमसे contact@dumpus.app पर संपर्क करें।"
-      ],
       "30DaysDelay": "ध्यान रखें कि ईमेल प्राप्त होने में 30 दिन तक का समय लग सकता है। धैर्य रखें!",
       "getData": "मेरा डेटा कैसे प्राप्त करें?"
     },
@@ -43,8 +39,7 @@
         "description": "डिस्कॉर्ड आपके ऐप पर आपके द्वारा की गई प्रत्येक गतिविधि को आपके \"डेटा पैकेज\" में रिकॉर्ड करता है। डंपस आपके खाते के बारे में आंकड़े और जानकारी उत्पन्न करने के लिए इस पैकेज का विश्लेषण करता है।"
       },
       {
-        "title": "क्या मैं डंपस पर भरोसा कर सकता हूँ?",
-        "description": "यह \"डेटा पैकेज\" बहुत संवेदनशील है. इसीलिए कोई भी हमारा कोड पढ़ सकता है और देख सकता है कि हम इसके साथ क्या करते हैं (100% खुला स्रोत)। यद्यपि हम एक निःशुल्क प्रोसेसिंग सर्वर प्रदान करते हैं, आप अपने डेटा पर पूर्ण नियंत्रण रखने के लिए अपने स्वयं के सर्वर का उपयोग कर सकते हैं।"
+        "title": "क्या मैं डंपस पर भरोसा कर सकता हूँ?"
       },
       {
         "title": "इसे अपने दोस्तों के साथ साझा करें!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "अपना डेटा पैकेज सबमिट करें",
-      "description": "अपनी पसंदीदा विधि चुनें",
-      "method": "तरीका {{n}}",
-      "noPackageYet": "अभी तक कोई पैकेज नहीं?",
-      "methods": {
-        "link": {
-          "title": "अपनी डिस्कॉर्ड लिंक दर्ज करें",
-          "description": "आप इसे डिस्कॉर्ड से प्राप्त ईमेल में प्राप्त कर सकते हैं। **आप इसे यहां डाउनलोड कर सकते हैं** शीर्षक वाले बटन से लिंक कॉपी करें।",
-          "discordLink": "डिस्कॉर्ड लिंक",
-          "advanced": "विकसित",
-          "backendURL": "बैकएंड यूआरएल",
-          "optional": "वैकल्पिक",
-          "backendURLHint": "आपका स्वयं का होस्ट किया गया ओपन सोर्स सर्वर यूआरएल",
-          "notice": "आगे बढ़ते हुए, आप हमारी [गोपनीयता नीति](https://dumpus.app/legal/privacy) और हमारी [शर्तें](https://dumpus.app/legal/terms) से सहमत होते हैं।",
-          "explore": "एक्सप्लोर करें!",
-          "errors": {
-            "required": "आवश्यक",
-            "url": "अमान्य यूआरएल",
-            "startWith": "लिंक {{url}} से शुरू होना चाहिए",
-            "emptyKey": "यूपीएन कुंजी खाली नहीं हो सकती"
-          }
-        },
-        "email": {
-          "title": "ईमेल स्थानांतरित करें (जल्द ही)",
-          "content": [
-            "डिस्कॉर्ड से प्राप्त ईमेल को **process@dumpus.app** पर स्थानांतरित करें। जब यह तैयार हो जाएगा तो हम आपको एक लिंक भेजेंगे।",
-            "जल्द ही फिर मिलेंगे!"
-          ]
-        },
-        "demo": {
-          "title": "डेमो"
-        }
-      }
+      "title": "अपना डेटा पैकेज सबमिट करें"
     },
     "loading": {
-      "queue": {
-        "title": "आप कतार में हैं!",
-        "why": "वहां कतार क्यों है?",
-        "whyContent": [
-          "डंपस एक निःशुल्क सेवा है, और हमारा सर्वर एक ही समय में कुछ पैकेजों से अधिक का विश्लेषण नहीं कर सकता है।",
-          "इसीलिए हमारे पास एक कतार है, यह सुनिश्चित करने के लिए कि हर कोई सेवा का उपयोग कर सके।",
-          "कतार से बचने के लिए आप हमारे एपीआई सर्वर को स्वयं-होस्ट कर सकते हैं।"
-        ],
-        "position": "पद",
-        "waitingTime": "अनुमानित प्रतीक्षा समय है",
-        "useBackend": "मेरे अपने बैकएंड का उपयोग करें"
-      },
-      "progress": {
-        "downloading": "Downloading",
-        "analyzing": "Analyzing",
-        "processed": "Processed",
-        "loading": {
-          "title": "We’re loading your data",
-          "description": "Please wait..."
-        },
-        "loadingDemo": {
-          "title": "We’re loading the demo",
-          "description": "Please wait..."
-        }
-      },
       "error": "An error occurred...",
       "unknownPackageId": "This package is unknown.",
-      "unauthorized": "You are not allowed to interact with this package data.",
-      "invalidLink": "Link invalid.",
-      "unknownError": "An unknown error occured.",
-      "expiredLink": "Link expired."
+      "unknownError": "An unknown error occured."
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "Surprising turn of events... Here is your path to recovery:",
     "retry": "Retry",
-    "report": "Report on GitHub",
-    "noInternet": "No Internet Connection",
-    "noInternetDescription": " Internet access is necessary to use the Dumpus app. Please reconnect to the Internet to continue."
+    "report": "Report on GitHub"
   },
   "sheerNumbers": "निरी संख्याएं",
   "mostActiveDMs": "सबसे सक्रिय डीएम",

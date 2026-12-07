@@ -20,10 +20,6 @@
     "shared": {
       "previous": "पछाडी जाऔं",
       "trust": "मैले यो app लाई किन विश्वास गरौँ?",
-      "trustContent": [
-        "Dumpus १००% open source छ। तपाईंले [GitHub](https://github.com/Androz2091/dumpus-app) मा Dumpus को कोड पढ्न सक्नुहुन्छ, र आफ्नै सर्भरमा पनि host गर्न सक्नुहुन्छ।",
-        "तपाईंको package यही डिभाइसमा पढिन्छ र यहीँ राखिन्छ। तपाइलाई केहि जिज्ञासाहरु भए हामीलाई तुरुन्तै contact@dumpus.app मा सम्पर्क गर्नुहोला।"
-      ],
       "30DaysDelay": "यो इमेल प्राप्त गर्न तपाइलाई ३० दिन सम्म लाग्न सक्छ। कृपया धैर्य गर्नुहोला!",
       "getData": "मा आफ्नो data कसरि प्राप्त गर्न सक्छु?"
     },
@@ -43,8 +39,7 @@
         "description": "Discord ले तपाइँको \"Data Package\" मा तपाइँले गरेका हरेक कार्यहरुको रेकर्ड राख्दछ। Dumpus ले तपाईको यस Data Package को विश्लेषण गरेर तपाइको खाताको तथ्यांक तथा जानकारी निकल्दछ।"
       },
       {
-        "title": "के म Dumpus माथि विश्वास गर्न सक्छु?",
-        "description": "यो \"Data Package\" भनेको एकदमै संबेदनशील कुरा हो। तेही भएर जोकोहीलेपनि हाम्रो code पढ्न र यसले के गर्दछ भनेर हेर्नसक्छ (१००% open source)। हामीले तपाइलाई free processing सर्भर त प्रदान गर्छौनै, तपाइले आफ्नो Data सुरक्षित राख्न आफ्नै सर्भर पनि प्रयोग गर्न सक्नुहुन्छ। "
+        "title": "के म Dumpus माथि विश्वास गर्न सक्छु?"
       },
       {
         "title": "साथीभाईहरुमाझ share गर्नुहोस!",
@@ -66,72 +61,12 @@
       }
     },
     "access": {
-      "title": "तपाइको Data Package submit गर्नुहोस्",
-      "description": "तपाइको मनपर्दो बिधि छान्नुहोस्।",
-      "method": "{{n}}औं बिधि",
-      "noPackageYet": "तपाईसंग package छैन?",
-      "methods": {
-        "link": {
-          "title": "तपाईको Discord link लेख्नुहोस्",
-          "description": "तपाइँले यसलाई Discord ले पठाएको email मा प्राप्त गर्न सक्नुहुन्छ। **You can download it here** नामको button को link copy गर्नुहोला।",
-          "discordLink": "Discord link",
-          "advanced": "Advanced",
-          "backendURL": "Backend URL",
-          "optional": "वैकल्पिक",
-          "backendURLHint": "तपाई आफैले होस्ट गरेको open source सर्भर URL",
-          "notice": "अगाडि बढ्नासाथै तपाईं हाम्रो [privacy policy](https://dumpus.app/legal/privacy) र हाम्रा [terms](https://dumpus.app/legal/terms) मा सहमति जनाउनुहुन्छ।",
-          "explore": "Explore!",
-          "errors": {
-            "required": "आवश्यक",
-            "url": "URL मिलेन",
-            "startWith": "Link {{url}} बाट सुरु हुनुपर्छ",
-            "emptyKey": "UPN key खाली हुनु हुदैन"
-          }
-        },
-        "email": {
-          "title": "Email transfer गर्नुहोस् (soon)",
-          "content": [
-            "Discord बाट प्राप्त email **process@dumpus.app** मा transfer गर्नुहोस्। यो तयार भएपछि हामी तपाईंलाई एउटा लिङ्क पठाउनेछौँ।",
-            "तपाइलाई चाडै भेटौला!"
-          ]
-        },
-        "demo": {
-          "title": "Demo"
-        }
-      }
+      "title": "तपाइको Data Package submit गर्नुहोस्"
     },
     "loading": {
-      "queue": {
-        "title": "तपाई queue मा हुनुहुन्छ!",
-        "why": "यहाँ किन queue छ?",
-        "whyContent": [
-          "Dumpus एक नि:शुल्क सेवा हो, र हाम्रो सर्भरले एकचोटीमा थोरै मात्र package handle गर्न सक्छ।",
-          "तेही भएर सबैजनाले यो सेवा विना कुनै अबरोध प्रयोग गर्न सकुन भनेर हामीले queue राखेका हौ।",
-          "तपाईं queue बाट बच्नको लागि हाम्रो API सर्भर आफै host गर्न सक्नुहुन्छ।"
-        ],
-        "position": "स्थान",
-        "waitingTime": "अनुमानित पर्खिनुपर्ने समय",
-        "useBackend": "मेरो आफ्नै backend प्रयोग गर"
-      },
-      "progress": {
-        "downloading": "डाउनलोड हुदैछ",
-        "analyzing": "विश्लेषण गरिंदै",
-        "processed": "Process भयो",
-        "loading": {
-          "title": "हामी तपाईंको डाटा लोड गर्दैछौं",
-          "description": "कृपया पर्खनुहोस..."
-        },
-        "loadingDemo": {
-          "title": "हामी डेमो लोड गर्दैछौं",
-          "description": "कृपया पर्खनुहोस..."
-        }
-      },
       "error": "An error occurred...",
       "unknownPackageId": "यो प्याकेज id गलत छ।",
-      "unauthorized": "तपाईंलाई यो प्याकेज डाटासँग अन्तरक्रिया गर्ने अनुमति छैन।",
-      "invalidLink": "यो link गलत छ।",
-      "unknownError": "एउटा unknown error देखा पर्‍यो।",
-      "expiredLink": "यो link को म्याद सकियो।"
+      "unknownError": "एउटा unknown error देखा पर्‍यो।"
     }
   },
   "stats": {
@@ -263,9 +198,7 @@
   "error": {
     "title": "आश्चर्यजनक घटना... recovery को लागि यहाँ थिच्नुहोस:",
     "retry": "फेरि प्रयास गर्नुहोस्",
-    "report": "GitHub मा रिपोर्ट गर्नुहोस्",
-    "noInternet": "इन्टरनेट उपलब्ध छैन",
-    "noInternetDescription": " Dumpus app  प्रयोग गर्न इन्टरनेट उपलब्ध हुनु आवश्यक छ। कृपया इन्टरनेट पुन: जडान गर्नुहोस्।"
+    "report": "GitHub मा रिपोर्ट गर्नुहोस्"
   },
   "sheerNumbers": "सरासर संख्याहरू",
   "mostActiveDMs": "एकदम सक्रिय DM हरु",

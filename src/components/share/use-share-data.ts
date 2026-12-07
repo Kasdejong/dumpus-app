@@ -124,7 +124,7 @@ export default function useShareData() {
   const topGuildsData = useTopGuildsData();
   const { chartData } = useSendingTimesData();
   const packageAPI = usePackageAPI();
-  const { getGuild } = useWidgetAPI({});
+  const { getGuild } = useWidgetAPI();
 
   const partial = Boolean(user.package_is_partial);
   // Which activity stream the processor read (#453), absent from databases

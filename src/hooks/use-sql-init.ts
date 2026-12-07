@@ -3,7 +3,6 @@
 import { useRef } from "react";
 import initSqlJs from "sql.js";
 import { useShallow } from "zustand/react/shallow";
-import { OnlineDisabledError } from "~/hooks/use-package-api";
 import { useAppStore } from "~/stores";
 import type { PackageData } from "~/types/sql";
 import {
@@ -27,7 +26,10 @@ const logger = createLogger({ tag: "package" });
 let movedOthers = false;
 
 export type PackageLoadErrorCode =
-  "STORAGE_FULL" | "UNKNOWN_PACKAGE_ID" | "UNAUTHORIZED" | "UNKNOWN_ERROR";
+  | "STORAGE_FULL"
+  | "UNKNOWN_PACKAGE_ID"
+  | "PACKAGE_MISSING"
+  | "UNKNOWN_ERROR";
 
 /** Why a package couldn't be opened, for the screen that says so. */
 class PackageLoadError extends Error {
@@ -46,7 +48,7 @@ export function loadErrorCode(err: unknown): PackageLoadErrorCode {
   return "UNKNOWN_ERROR";
 }
 
-/** The SQLite bytes of a downloaded package, which the API gzips. */
+/** The SQLite bytes of a read package, which the processor gzips. */
 async function inflate(gzipped: ArrayBuffer) {
   if (typeof DecompressionStream === "function") {
     try {
@@ -97,8 +99,8 @@ export default function useSQLInit() {
 
   /**
    * The bytes of package `id`, from IndexedDB, else from `localStorage`, where
-   * the app kept them before (moving them over on the way), else downloaded
-   * again with the package's key, for when the device cleared its storage.
+   * the app kept them before (moving them over on the way), else none, when
+   * the device cleared its storage and the file has to be opened again.
    */
   async function readPackage(id: string) {
     const stored = await getPackageBytes(id).catch((err) => {
@@ -117,8 +119,8 @@ export default function useSQLInit() {
 
     const pkg = packages.find((pkg) => pkg.id === id);
     if (!pkg) throw new PackageLoadError("UNKNOWN_PACKAGE_ID");
-    // This build can't download it again: the package has to be read from its file.
-    throw new OnlineDisabledError();
+    // Nothing to download it from: only its file can bring it back.
+    throw new PackageLoadError("PACKAGE_MISSING");
   }
 
   /**
@@ -201,7 +203,7 @@ export default function useSQLInit() {
   }
 
   /**
-   * Opens package `id` as the app's database: the one just downloaded when
+   * Opens package `id` as the app's database: the one just read when
    * `initData` is given, which is stored first, else the stored one. Rejects
    * when it can't, see `loadErrorCode`.
    */

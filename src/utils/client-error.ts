@@ -1,9 +1,6 @@
 import { useEffect } from "react";
 
 export type FailureStep =
-  | "process"
-  | "status"
-  | "download"
   | "import"
   // A package read from its file.
   | "read"

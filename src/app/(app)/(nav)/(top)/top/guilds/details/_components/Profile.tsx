@@ -22,7 +22,7 @@ export default function Profile({
   discordLink: string;
 }) {
   const { t } = useTranslation();
-  const { getGuild } = useWidgetAPI({});
+  const { getGuild } = useWidgetAPI();
 
   const { isSuccess, data } = useQuery({
     queryKey: ["widget", guild.guild_id],

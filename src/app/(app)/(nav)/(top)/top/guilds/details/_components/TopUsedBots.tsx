@@ -17,7 +17,7 @@ type Bot = Pick<
 function BotCard({ bot }: { bot: Bot }) {
   const { t } = useTranslation();
   const selectedPackage = useSelectedPackage();
-  const api = usePackageAPI({ baseURL: selectedPackage.backendURL });
+  const api = usePackageAPI();
 
   const { data } = useQuery({
     queryKey: ["user", bot.associated_user_id],

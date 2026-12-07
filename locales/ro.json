@@ -22,7 +22,7 @@
       "trust": "De ce ar trebui să am încredere în aplicația asta?",
       "trustContent": [
         "Dumpus este sursă deschisă 100%. Poți citi codul pe [GitHub](https://github.com/Androz2091/dumpus-app), și chiar să găzduiești propriul server.",
-        "Aplicația funcționează fără date care pot fi citite stocate pe API-ul extern. Dacă mai aveți întrebări, nu ezitați să ne contactați la contact@dumpus.app."
+        "Pachetul tău este citit și păstrat pe acest dispozitiv. Dacă mai aveți întrebări, nu ezitați să ne contactați la contact@dumpus.app."
       ],
       "30DaysDelay": "Rețineți că poate dura până la 30 de zile pentru a primi e-mailul. Fii răbdător!",
       "getData": "Cum să îmi obțin datele?"
@@ -205,8 +205,7 @@
       "UPNKey": "UPN key",
       "dateAdded": "Added on",
       "packageID": "Package ID",
-      "discordUser": "Discord user",
-      "backendURL": "Backend URL"
+      "discordUser": "Discord user"
     },
     "languages": {
       "switch": "Switch language",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Danger Zone",
-      "description": "Your data will be deleted from this device and our servers, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
+      "description": "Your data will be deleted from this device, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
       "loading": "Deleting...",
       "quit": "Quit and reset"
     },

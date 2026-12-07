@@ -22,7 +22,7 @@
       "trust": "Dlaczego mam ufać aplikacji?",
       "trustContent": [
         "Dumpus jest w 100% otwartym oprogramowaniem. Możesz sprawdzić kod na [GitHub](https://github.com/Androz2091/dumpus-app), a nawet stworzyć swój własny serwer.",
-        "Aplikacja działa bez żadnego odczytywania danych przechowywanych w zewnętrznym API. Jeśli masz jakieś pytania, skontaktuj się z nami pod adresem contact@dumpus.app."
+        "Twoja paczka jest odczytywana i przechowywana na tym urządzeniu. Jeśli masz jakieś pytania, skontaktuj się z nami pod adresem contact@dumpus.app."
       ],
       "30DaysDelay": "Pamiętaj, że otrzymanie wiadomości e-mail może zająć do 30 dni. Bądź cierpliwy!",
       "getData": "Jak uzyskać moje dane?"
@@ -205,8 +205,7 @@
       "UPNKey": "Klucz UPN",
       "dateAdded": "Dodano",
       "packageID": "ID Pakietu",
-      "discordUser": "Użytkownik Discorda",
-      "backendURL": "Adres URL backendu"
+      "discordUser": "Użytkownik Discorda"
     },
     "languages": {
       "switch": "Zmień Język",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Strefa niebezpieczeństwa",
-      "description": "Twoje dane zostaną usunięte z tego urządzenia i naszych serwerów, ale nadal możesz mieć do nich dostęp, korzystając z wiadomości e-mail wysłanej przez Discorda. Dziękujemy za wypróbowanie aplikacji, przekaż nam swoją opinię na GitHub!",
+      "description": "Twoje dane zostaną usunięte z tego urządzenia, ale nadal możesz mieć do nich dostęp, korzystając z wiadomości e-mail wysłanej przez Discorda. Dziękujemy za wypróbowanie aplikacji, przekaż nam swoją opinię na GitHub!",
       "loading": "Usuwanie...",
       "quit": "Zamknij i zresetuj"
     },

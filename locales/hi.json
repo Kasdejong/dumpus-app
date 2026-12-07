@@ -22,7 +22,7 @@
       "trust": "मुझे इस ऐप पर भरोसा क्यों करना चाहिए?",
       "trustContent": [
         "डंपस 100% खुला स्रोत है। आप [GitHub](https://github.com/Androz2091/dumpus-app) पर कोड पढ़ सकते हैं और अपना स्वयं का सर्वर भी होस्ट कर सकते हैं।",
-        "ऐप बाहरी एपीआई पर संग्रहीत किसी भी पठनीय डेटा के बिना काम कर रहा है। यदि आपके पास अभी भी कोई प्रश्न है, तो बेझिझक हमसे contact@dumpus.app पर संपर्क करें।"
+        "आपका पैकेज इसी डिवाइस पर पढ़ा और रखा जाता है। यदि आपके पास अभी भी कोई प्रश्न है, तो बेझिझक हमसे contact@dumpus.app पर संपर्क करें।"
       ],
       "30DaysDelay": "ध्यान रखें कि ईमेल प्राप्त होने में 30 दिन तक का समय लग सकता है। धैर्य रखें!",
       "getData": "मेरा डेटा कैसे प्राप्त करें?"
@@ -205,8 +205,7 @@
       "UPNKey": "UPN key",
       "dateAdded": "Added on",
       "packageID": "Package ID",
-      "discordUser": "Discord user",
-      "backendURL": "Backend URL"
+      "discordUser": "Discord user"
     },
     "languages": {
       "switch": "Switch language",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Danger Zone",
-      "description": "Your data will be deleted from this device and our servers, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
+      "description": "Your data will be deleted from this device, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
       "loading": "Deleting...",
       "quit": "Quit and reset"
     },

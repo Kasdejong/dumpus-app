@@ -4,7 +4,6 @@ import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useShallow } from "zustand/react/shallow";
-import { DEFAULT_PACKAGE_API_URL } from "~/constants";
 import usePackageAPI from "~/hooks/use-package-api";
 import useSQLInit from "~/hooks/use-sql-init";
 import { useTranslation } from "~/i18n/client";
@@ -28,7 +27,7 @@ export default function Page() {
   );
   const nextID = getNextID(selectedID);
   const { init } = useSQLInit();
-  const api = usePackageAPI({});
+  const api = usePackageAPI();
   const [importFailure, setImportFailure] = useState<Error | null>(null);
 
   const { data, error: downloadFailure } = useQuery({
@@ -46,7 +45,6 @@ export default function Page() {
           initialData: data!.data!,
           packageLink,
           UPNKey,
-          backendURL: DEFAULT_PACKAGE_API_URL,
         },
       })
         .then(() => {

@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import initSqlJs from "sql.js";
 import { useShallow } from "zustand/react/shallow";
-import packageAPI from "~/hooks/use-package-api";
+import { OnlineDisabledError } from "~/hooks/use-package-api";
 import { useAppStore } from "~/stores";
 import type { PackageData } from "~/types/sql";
 import {
@@ -117,16 +117,8 @@ export default function useSQLInit() {
 
     const pkg = packages.find((pkg) => pkg.id === id);
     if (!pkg) throw new PackageLoadError("UNKNOWN_PACKAGE_ID");
-    logger.info(`package ${id} isn't on this device, downloading it again`);
-    const { data, errorMessageCode } = await packageAPI({
-      baseURL: pkg.backendURL,
-    }).data({ packageID: pkg.package_id, UPNKey: pkg.UPNKey });
-    if (!data) throw new PackageLoadError(errorMessageCode ?? "UNKNOWN_ERROR");
-
-    const bytes = await inflate(data);
-    // Opened from memory if it can't be kept: the next start downloads again.
-    await putPackageBytes(id, bytes).catch((err) => logger.error(err));
-    return bytes;
+    // This build can't download it again: the package has to be read from its file.
+    throw new OnlineDisabledError();
   }
 
   /**
@@ -142,7 +134,6 @@ export default function useSQLInit() {
       initialData: ArrayBuffer;
       packageLink: string;
       UPNKey: string;
-      backendURL: string;
       source?: "file";
     };
   }) {
@@ -195,7 +186,6 @@ export default function useSQLInit() {
         packageLink: initData.packageLink,
         UPNKey: initData.UPNKey,
         dateAdded,
-        backendURL: initData.backendURL,
         ...(initData.source && { source: initData.source }),
         ...packageData,
       };

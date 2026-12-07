@@ -27,11 +27,11 @@ export default function DangerZone() {
   async function handler() {
     setLoading(true);
 
-    for (const { backendURL, package_id, UPNKey, id } of packages) {
+    for (const { package_id, UPNKey, id } of packages) {
       localStorage.removeItem(getStorageKey(id));
       if (package_id === "demo") break;
 
-      await packageAPI({ baseURL: backendURL }).remove({
+      await packageAPI().remove({
         packageID: package_id,
         UPNKey,
       });

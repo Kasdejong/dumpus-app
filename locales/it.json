@@ -22,7 +22,7 @@
       "trust": "Perché dovrei fidarmi dell'app?",
       "trustContent": [
         "Dumpus è 100% open source. Puoi leggere il codice su [GitHub](https://github.com/Androz2091/dumpus-app) e persino hostare il tuo server.",
-        "L'app funziona senza alcun dato leggibile memorizzato sull'API esterna. Se hai ancora domande, non esitare a contattarci a contact@dumpus.app."
+        "Il tuo pacchetto viene letto e conservato su questo dispositivo. Se hai ancora domande, non esitare a contattarci a contact@dumpus.app."
       ],
       "30DaysDelay": "Tieni a mente che può richiedere fino a 30 giorni ricevere l'email. Sii paziente!",
       "getData": "Come ottenere i miei dati?"
@@ -205,8 +205,7 @@
       "UPNKey": "Chiave UPN",
       "dateAdded": "Aggiunto il",
       "packageID": "ID Pacchetto",
-      "discordUser": "Utente Discord",
-      "backendURL": "URL Backend"
+      "discordUser": "Utente Discord"
     },
     "languages": {
       "switch": "Cambia lingua",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Zona pericolosa",
-      "description": "I tuoi dati verranno eliminati da questo dispositivo e dai nostri server, ma puoi comunque accedervi utilizzando l'email inviata da Discord. Grazie per aver provato l'app, lasciaci qualche feedback su GitHub!",
+      "description": "I tuoi dati verranno eliminati da questo dispositivo, ma puoi comunque accedervi utilizzando l'email inviata da Discord. Grazie per aver provato l'app, lasciaci qualche feedback su GitHub!",
       "loading": "Cancellazione in corso...",
       "quit": "Esci e resetta"
     },

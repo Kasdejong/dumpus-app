@@ -16,7 +16,7 @@ export default function PackageDetails() {
   const { t } = useTranslation();
   const selectedPackage = useSelectedPackage();
   const deletePackage = useDeletePackage();
-  const api = usePackageAPI({ baseURL: selectedPackage?.backendURL });
+  const api = usePackageAPI();
   const copy = useCopy();
   const [deleting, setDeleting] = useState(false);
 
@@ -75,13 +75,6 @@ export default function PackageDetails() {
           onClick={() => copy(selectedPackage.package_owner_name)}
           title={selectedPackage.package_owner_name}
           description={t("settings.packageDetails.discordUser")}
-          reverseTexts
-          rightIcon={ClipboardDocumentIcon}
-        />
-        <DetailCard
-          onClick={() => copy(selectedPackage.backendURL)}
-          title={selectedPackage.backendURL}
-          description={t("settings.packageDetails.backendURL")}
           reverseTexts
           rightIcon={ClipboardDocumentIcon}
         />

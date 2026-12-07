@@ -38,10 +38,6 @@ export const links = [
   },
 ] satisfies (Link & { desktop?: boolean })[];
 
-export const DEFAULT_PACKAGE_API_URL = "https://api.dumpus.app";
-
-export const DEFAULT_WIDGET_API_URL = "https://api.dumpus.app/widget";
-
 export const SQL_DEFAULT_LIMIT = 20;
 
 export const BASE_URL = "https://web.dumpus.app";

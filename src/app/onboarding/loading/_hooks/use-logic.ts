@@ -4,7 +4,6 @@ import { useQuery } from "@tanstack/react-query";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useShallow } from "zustand/react/shallow";
-import { DEFAULT_PACKAGE_API_URL } from "~/constants";
 import usePackageAPI from "~/hooks/use-package-api";
 import useSQLInit, { loadErrorCode } from "~/hooks/use-sql-init";
 import { useAppStore } from "~/stores";
@@ -113,7 +112,6 @@ function useRedirect({
   initialData,
   packageLink,
   UPNKey,
-  backendURL,
   reprocess,
   afterInit,
 }: {
@@ -121,7 +119,6 @@ function useRedirect({
   initialData?: ArrayBuffer;
   packageLink: string;
   UPNKey: string;
-  backendURL?: string;
   reprocess?: string;
   afterInit: () => void;
 }) {
@@ -151,7 +148,6 @@ function useRedirect({
           initialData: initialData!,
           packageLink,
           UPNKey,
-          backendURL: backendURL || DEFAULT_PACKAGE_API_URL,
         },
       });
       afterInit();
@@ -170,7 +166,7 @@ function useRedirect({
 
 export default function useLogic() {
   const { packageLink, backendURL, UPNKey, reprocess } = useURLParams();
-  const api = usePackageAPI({ baseURL: backendURL });
+  const api = usePackageAPI();
   const [setLoadingData, setPackage, selectedID] = useAppStore(
     useShallow(({ config }) => [
       config.setLoadingData,
@@ -222,7 +218,6 @@ export default function useLogic() {
     initialData: data.data?.data || undefined,
     packageLink: packageLink || "",
     UPNKey: UPNKey || "",
-    backendURL,
     reprocess,
     afterInit: () => {
       setLoadingData(undefined);

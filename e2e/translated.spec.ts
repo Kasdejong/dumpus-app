@@ -1,8 +1,8 @@
-import { FAKE_PACKAGE_LINK } from "./fixtures/dataset";
+import { buildPackageZip } from "./fixtures/package-zip";
 import { expect, test } from "./fixtures/test";
 
 test("a package loads on a page a browser translated", async ({ page }) => {
-  await page.goto("/onboarding/access/link/");
+  await page.goto("/onboarding/access/file/");
   // Google Translate puts each text node it translates in <font> elements
   // of its own. React keeps the original node, now out of the page, and
   // throws if it has to remove it.
@@ -24,7 +24,10 @@ test("a package loads on a page a browser translated", async ({ page }) => {
     }
   });
 
-  await page.getByLabel("Discord link").fill(FAKE_PACKAGE_LINK);
-  await page.getByRole("button", { name: "Explore!" }).click();
-  await expect(page).toHaveURL(/\/overview\/$/);
+  await page.locator('input[type="file"]').setInputFiles({
+    name: "package.zip",
+    mimeType: "application/zip",
+    buffer: buildPackageZip(),
+  });
+  await expect(page).toHaveURL(/\/overview\/$/, { timeout: 30_000 });
 });

@@ -43,7 +43,7 @@
       "trust": "Pourquoi devrais-je faire confiance à l'application ?",
       "trustContent": [
         "Dumpus est 100% open source. Vous pouvez lire la documentation sur [GitHub](https://github.com/Androz2091/dumpus-app), et même héberger votre propre serveur.",
-        "L'application fonctionne sans aucune donnée lisible stockée sur l'API externe. Si vous avez encore des questions, n'hésitez pas à nous contacter à l'email suivant contact@dumpus.app."
+        "Votre paquet est lu et conservé sur cet appareil. Si vous avez encore des questions, n'hésitez pas à nous contacter à l'email suivant contact@dumpus.app."
       ],
       "30DaysDelay": "N'oubliez pas qu'il peut s'écouler jusqu'à 30 jours avant que vous ne receviez l'e-mail. Soyez patient !",
       "getData": "Comment obtenir mes données ?",
@@ -120,8 +120,8 @@
           "choose": "Choisir le fichier",
           "reading": "Lecture de votre paquet...",
           "readingHint": "Cela peut prendre une minute sur un téléphone. Gardez Dumpus ouvert.",
-          "storing": "Enregistrement d'une copie chiffrée...",
-          "storingHint": "Elle est chiffrée avec une clé gardée sur cet appareil.",
+          "storing": "Ouverture de votre paquet...",
+          "storingHint": "Il reste sur cet appareil.",
           "errors": {
             "notZip": "Ce n'est pas un fichier zip. Sélectionnez le package.zip de l'e-mail de Discord, tel que vous l'avez téléchargé.",
             "unknown": "Dumpus n'a pas pu lire ce fichier. Vérifiez qu'il s'agit bien du package.zip de l'e-mail de Discord.",
@@ -260,8 +260,7 @@
       "UPNKey": "Clé UPN",
       "dateAdded": "Ajouté le",
       "packageID": "ID du paquet",
-      "discordUser": "Utilisateur Discord",
-      "backendURL": "URL du Backend"
+      "discordUser": "Utilisateur Discord"
     },
     "languages": {
       "switch": "Changer de langue",
@@ -277,7 +276,7 @@
     },
     "dangerZone": {
       "title": "Zone dangereuse",
-      "description": "Vos données seront supprimées de cet appareil et de nos serveurs, mais vous pouvez toujours y accéder en utilisant l'e-mail envoyé par Discord. Merci d'avoir essayé l'application, faites-nous part de vos commentaires sur GitHub !",
+      "description": "Vos données seront supprimées de cet appareil, mais vous pouvez toujours y accéder en utilisant l'e-mail envoyé par Discord. Merci d'avoir essayé l'application, faites-nous part de vos commentaires sur GitHub !",
       "loading": "Suppression...",
       "quit": "Quitter et réinitialiser."
     },
@@ -535,7 +534,7 @@
   },
   "reprocess": {
     "title": "Une version plus récente peut lire davantage de votre paquet",
-    "description": "Dumpus va le relire avec le lien enregistré sur cet appareil, vous n'avez rien à coller. Vos statistiques actuelles restent en place jusqu'à ce que les nouvelles soient prêtes, et notre serveur supprime le lien dès le début du traitement.",
+    "description": "Dumpus va le relire avec le lien enregistré sur cet appareil, vous n'avez rien à coller. Vos statistiques actuelles restent en place jusqu'à ce que les nouvelles soient prêtes.",
     "update": "Mettre à jour mes statistiques",
     "notNow": "Pas maintenant",
     "errors": {

@@ -64,24 +64,6 @@ export type PackageAPIDataResponse = Prettify<
   | { data: null; errorMessageCode: "UNKNOWN_PACKAGE_ID" | "UNAUTHORIZED" }
 >;
 
-export type PackageAPIBlobResponse = Prettify<{
-  url: string;
-  // null for demo (unencrypted); hex string for real packages
-  iv: string | null;
-  ttl: number;
-}>;
-
-// A presigned POST: `fields` go in the form before the file.
-export type PackageAPIUploadURLResponse = Prettify<{
-  url: string;
-  fields: Record<string, string>;
-}>;
-
-export type PackageAPIRemoveResponse = Prettify<{
-  isDeleted: boolean;
-  errorMessageCode: "UNKNOWN_PACKAGE_ID" | "UNAUTHORIZED";
-}>;
-
 export type PackageAPIUserResponse = Prettify<
   | {
       avatar_url: string;

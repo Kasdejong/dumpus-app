@@ -7,8 +7,6 @@ import { useShallow } from "zustand/react/shallow";
 import Button from "~/components/Button";
 import EmptyState from "~/components/EmptyState";
 import RenderMarkdown from "~/components/RenderMarkdown";
-import { DEFAULT_PACKAGE_API_URL } from "~/constants";
-import usePackageAPI from "~/hooks/use-package-api";
 import useSQLInit from "~/hooks/use-sql-init";
 import { useTranslation } from "~/i18n/client";
 import {
@@ -34,7 +32,6 @@ export default function Page() {
   const { t } = useTranslation();
   const router = useRouter();
   const { init } = useSQLInit();
-  const api = usePackageAPI({ baseURL: DEFAULT_PACKAGE_API_URL });
   const [selectedID, getNextID, packages, setShowSharePopup] = useAppStore(
     useShallow(({ config, database, ui }) => [
       config.selectedID,
@@ -72,22 +69,6 @@ export default function Page() {
         signal,
       );
       setState({ step: "storing" });
-      try {
-        await api.store({
-          packageID: pkg.packageID,
-          UPNKey: pkg.key,
-          gzipped: pkg.gzipped,
-          version: pkg.version,
-        });
-      } catch (err) {
-        // The package opens without it, only with no profile pictures.
-        logger.error("couldn't store the package's copy", err);
-        reportClientError({
-          error: err,
-          step: "upload",
-          packageID: pkg.packageID,
-        });
-      }
       signal.throwIfAborted();
       await init({
         id: getNextID(selectedID),
@@ -95,7 +76,6 @@ export default function Page() {
           initialData: new Uint8Array(pkg.gzipped).buffer,
           packageLink: "",
           UPNKey: pkg.key,
-          backendURL: DEFAULT_PACKAGE_API_URL,
           source: "file",
         },
       });

@@ -123,7 +123,7 @@ export default function useShareData() {
   const topDMsData = useTopDMsData();
   const topGuildsData = useTopGuildsData();
   const { chartData } = useSendingTimesData();
-  const packageAPI = usePackageAPI({ baseURL: user.backendURL });
+  const packageAPI = usePackageAPI();
   const { getGuild } = useWidgetAPI({});
 
   const partial = Boolean(user.package_is_partial);

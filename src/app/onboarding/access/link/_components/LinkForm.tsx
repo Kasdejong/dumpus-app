@@ -75,7 +75,7 @@ export default function LinkForm() {
   });
 
   async function onSubmit({ discordLink, backendURL }: Schema) {
-    if (backendURL && !(await packageAPI({ baseURL: backendURL }).isAlive())) {
+    if (backendURL && !(await packageAPI().isAlive())) {
       form.setError("backendURL", {
         message: t("onboarding.access.methods.link.errors.noBackend"),
       });

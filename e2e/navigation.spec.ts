@@ -14,25 +14,25 @@ test("navigating between the main pages", async ({ page }) => {
 
   await nav("Stats");
   await expect(page).toHaveURL(/\/stats\/$/);
-  await expect(page.getByText("109,734 messages sent")).toBeVisible();
+  await expect(page.getByText("6 messages sent")).toBeVisible();
 
   await nav("Top");
   await expect(page).toHaveURL(/\/top\/dms\/$/);
-  await expect(link(/Pixel Otter/)).toBeVisible();
+  await expect(link(/friend_one/)).toBeVisible();
   await nav("Guilds");
   await expect(page).toHaveURL(/\/top\/guilds\/$/);
-  await expect(link(/Synthwave Cafe/)).toBeVisible();
+  await expect(link(/Guild One/)).toBeVisible();
   await nav("Channels");
   await expect(page).toHaveURL(/\/top\/channels\/$/);
-  await expect(link(/#general.*Synthwave Cafe/)).toBeVisible();
+  await expect(link(/#general.*Guild One/)).toBeVisible();
   await nav("DMs");
 
-  await link(/Pixel Otter/).click();
+  await link(/friend_one/).click();
   await expect(page).toHaveURL(/\/top\/dms\/details\/\?id=\d+&/);
-  await expect(stat(page, "total messages sent")).toHaveText("8,199");
+  await expect(stat(page, "total messages sent")).toHaveText("3");
   // Opened by its URL, as a shared link does.
   await page.reload();
-  await expect(stat(page, "total messages sent")).toHaveText("8,199");
+  await expect(stat(page, "total messages sent")).toHaveText("3");
   // A details page links back to the list it was opened from.
   await page.locator('a[href*="#dm-"]').filter({ visible: true }).click();
   await expect(page).toHaveURL(/\/top\/dms\/#dm-\d+$/);
@@ -40,7 +40,7 @@ test("navigating between the main pages", async ({ page }) => {
   await nav("Overview");
   await page.locator('a[href^="/settings"]').filter({ visible: true }).click();
   await expect(page).toHaveURL(/\/settings\//);
-  await expect(stat(page, "Discord user")).toHaveText("nova.quill");
+  await expect(stat(page, "Discord user")).toHaveText("owner_user");
   // The back arrow on mobile, the logo on desktop.
   await page
     .locator('a[href^="/overview"]')

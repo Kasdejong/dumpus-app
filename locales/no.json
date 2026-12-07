@@ -22,7 +22,7 @@
       "trust": "Hvorfor skal jeg stole på appen?",
       "trustContent": [
         "Dumpus er 100% åpen kildekode. Du kan lese gjennom koden på [GitHub](https://github.com/Androz2091/dumpus-app), og til og med kjøre din egen server.",
-        "Appen fungerer uten noe lesbar data lagret på det eksterne API-et. Hvis du uansett har noen spørsmål, ta gjerne kontakt med oss på contact@dumpus.app."
+        "Pakken din leses og lagres på denne enheten. Hvis du uansett har noen spørsmål, ta gjerne kontakt med oss på contact@dumpus.app."
       ],
       "30DaysDelay": "Husk at det kan ta opptil 30 dager å motta e-posten. Vær tolmodig!",
       "getData": "Hvordan skaffer jeg datapakken?"
@@ -205,8 +205,7 @@
       "UPNKey": "UPN nøkkel",
       "dateAdded": "Lagt til den",
       "packageID": "Pakke ID",
-      "discordUser": "Discord bruker",
-      "backendURL": "Backend-URL"
+      "discordUser": "Discord bruker"
     },
     "languages": {
       "switch": "Bytt språk",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Faresonen",
-      "description": "Dataene dine vil bli slettet fra denne enheten og våre servere, men du kan fortsatt få tilgang til dem ved å bruke e-posten sendt av Discord. Takk for at du prøvde appen, gi oss gjerne en tilbakemelding på GitHub!",
+      "description": "Dataene dine vil bli slettet fra denne enheten, men du kan fortsatt få tilgang til dem ved å bruke e-posten sendt av Discord. Takk for at du prøvde appen, gi oss gjerne en tilbakemelding på GitHub!",
       "loading": "Sletter...",
       "quit": "Avslutt og tilbakestill"
     },

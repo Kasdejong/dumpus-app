@@ -13,7 +13,7 @@ export default function useUserDetails({ userID }: { userID: string }) {
     useShallow(({ usersCache, setUsersCache }) => [usersCache, setUsersCache]),
   );
   const selectedPackage = useSelectedPackage();
-  const api = usePackageAPI({ baseURL: selectedPackage.backendURL });
+  const api = usePackageAPI();
   const doneRef = useRef(false);
 
   const { data } = useQuery({

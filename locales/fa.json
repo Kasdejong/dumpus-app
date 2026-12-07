@@ -22,7 +22,7 @@
       "trust": "چرا باید به این برنامه اعتماد کنم؟",
       "trustContent": [
         "دامپوس %100 متن باز و غیر رمزگذاری شده است. شما میتوانید کد را در (https://github.com/Androz2091/dumpus-app)[گیتهاب] بخوانید، و حتی سرور خود را میزبانی کنید.",
-        "این برنامه بدون هیچ داده قابل خواندن ذخیره شده در رابط برنامه نویسی کاربردی خارجی کار میکند."
+        "بسته شما روی همین دستگاه خوانده و نگهداری می‌شود."
       ],
       "30DaysDelay": "لطفا به یاد داشته باشید که بیش از 30 روز طول میکشد تا ایمیل را دریافت کنید. صبور باشید!",
       "getData": "چطور داده های خود را دریافت کنم؟"
@@ -205,8 +205,7 @@
       "UPNKey": "UPN key",
       "dateAdded": "Added on",
       "packageID": "Package ID",
-      "discordUser": "Discord user",
-      "backendURL": "Backend URL"
+      "discordUser": "Discord user"
     },
     "languages": {
       "switch": "Switch language",
@@ -215,7 +214,7 @@
     },
     "dangerZone": {
       "title": "Danger Zone",
-      "description": "Your data will be deleted from this device and our servers, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
+      "description": "Your data will be deleted from this device, but you can still access it by using the email sent by Discord. Thanks for trying the app, give us some feedback on GitHub!",
       "loading": "Deleting...",
       "quit": "Quit and reset"
     },

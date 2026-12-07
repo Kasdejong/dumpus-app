@@ -21,7 +21,8 @@ type Package = {
   packageLink: string;
   UPNKey: string;
   dateAdded: string;
-  backendURL: string;
+  /** Only on packages saved by older builds. */
+  backendURL?: string;
   /** The processor major.minor the banner no longer offers a reprocess for. */
   reprocessDismissedVersion?: string;
   /**

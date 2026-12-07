@@ -19,7 +19,7 @@ export default function ReprocessBanner() {
   const sql = useSQL();
   const selectedPackage = useSelectedPackage();
   const setPackage = useAppStore(({ config }) => config.setPackage);
-  const api = usePackageAPI({ baseURL: selectedPackage?.backendURL });
+  const api = usePackageAPI();
   // `setPackage` keeps the list, so the store doesn't render this again.
   const [dismissed, setDismissed] = useState(false);
   const [openedAt] = useState(() => Date.now());

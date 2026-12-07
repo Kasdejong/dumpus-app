@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import { forwardRef, useMemo, useState } from "react";
 import { palette } from "~/utils/palette";
+import { useShareFormat } from "./format";
 import useFitText from "./use-fit-text";
 
 export const STORY = { width: 1080, height: 1920 };
@@ -363,6 +364,7 @@ export default forwardRef<
   { background, square, light, texture, rangeLabel, className, children },
   ref,
 ) {
+  const { t } = useShareFormat();
   return (
     <div
       ref={ref}
@@ -377,13 +379,14 @@ export default forwardRef<
       <div className={clsx("relative flex min-h-0 flex-1 flex-col", className)}>
         {children}
       </div>
+      {/* Logo and range row keeps its place; the credit sits on its own line in the bottom margin below it. */}
       <div
         className={clsx(
-          "absolute right-[88px] left-[88px] flex items-center justify-between",
-          square ? "bottom-[64px]" : "bottom-[150px]",
+          "absolute right-[88px] left-[88px] flex flex-col",
+          square ? "bottom-[20px] gap-[14px]" : "bottom-[92px] gap-[28px]",
         )}
       >
-        <div className="flex items-center gap-[22px] text-[42px] font-extrabold tracking-[-0.01em]">
+        <div className="flex items-center justify-between">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/assets/logo.png"
@@ -392,21 +395,23 @@ export default forwardRef<
             height={square ? 72 : 84}
             draggable={false}
             className={clsx(
-              "block shadow-[0_0_0_3px_rgba(255,255,255,0.14)]",
+              "block shrink-0 shadow-[0_0_0_3px_rgba(255,255,255,0.14)]",
               square
                 ? "size-[72px] rounded-[18px]"
                 : "size-[84px] rounded-[22px]",
             )}
           />
-          dumpus.app
+          <div
+            className={clsx(
+              "shrink-0 rounded-full px-[30px] py-[14px] text-[34px] font-bold tracking-[0.01em]",
+              light ? "bg-[rgba(2,6,23,0.12)]" : "bg-[rgba(255,255,255,0.14)]",
+            )}
+          >
+            {rangeLabel}
+          </div>
         </div>
-        <div
-          className={clsx(
-            "rounded-full px-[30px] py-[14px] text-[34px] font-bold tracking-[0.01em]",
-            light ? "bg-[rgba(2,6,23,0.12)]" : "bg-[rgba(255,255,255,0.14)]",
-          )}
-        >
-          {rangeLabel}
+        <div className="text-[30px] leading-none font-semibold whitespace-nowrap opacity-75">
+          {t("share.card.credit")}
         </div>
       </div>
     </div>

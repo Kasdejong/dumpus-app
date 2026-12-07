@@ -215,8 +215,7 @@
     "recap": "分享您的回顧",
     "recapDescription": "在 Twitter、Instagram、Reddit、Discord 上與您的朋友分享您的回顧！ :)",
     "popup": {
-      "title": "這是我的 Discord 回顧！",
-      "description": "在 https://dumpus.app 上生成，自己嘗試一下！"
+      "title": "這是我的 Discord 回顧！"
     }
   },
   "exitingDemo": "正在退出...",

@@ -215,8 +215,7 @@
     "recap": "Share your recap",
     "recapDescription": "Share your recap with your friends on Twitter, Instagram, Reddit, Discord...! :)",
     "popup": {
-      "title": "Here is my Discord recap!",
-      "description": "Generated on https://dumpus.app, try it yourself!"
+      "title": "Here is my Discord recap!"
     }
   },
   "exitingDemo": "Exiting...",

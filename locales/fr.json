@@ -287,8 +287,7 @@
     "recap": "Partager votre récapitulatif",
     "recapDescription": "Partagez votre récapitulatif avec vos amis sur Twitter, Instagram, Reddit, Discord...! :)",
     "popup": {
-      "title": "Voici mon récapitulatif Discord !",
-      "description": "Généré sur https://dumpus.app, essayez vous-même !"
+      "title": "Voici mon récapitulatif Discord !"
     },
     "error": "Une erreur est survenue...",
     "close": "Fermer",

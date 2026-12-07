@@ -215,8 +215,7 @@
     "recap": "Del oppsummeringen din",
     "recapDescription": "Del kortet ditt med vennene dine på Twitter, Instagram, Reddit, Discord...! :)",
     "popup": {
-      "title": "Her er mitt Discord recap!",
-      "description": "Generert på https://dumpus.app, prøv det selv!"
+      "title": "Her er mitt Discord recap!"
     }
   },
   "exitingDemo": "Avslutter...",

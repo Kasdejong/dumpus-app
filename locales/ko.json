@@ -259,8 +259,7 @@
     "recap": "리캡 공유하기",
     "recapDescription": "Twitter, Instagram, Reddit, Discord에서 친구들과 리캡을 공유해 보세요! :)",
     "popup": {
-      "title": "내 Discord 리캡이에요!",
-      "description": "Dumpus로 만들었어요. 직접 해 보세요! https://dumpus.app"
+      "title": "내 Discord 리캡이에요!"
     },
     "error": "오류가 발생했어요...",
     "close": "닫기",

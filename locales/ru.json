@@ -215,8 +215,7 @@
     "recap": "Напиши отзыв",
     "recapDescription": "Поделитесь своим мнением с друзьями в Twitter, Instagram, Reddit, Discord...! :)",
     "popup": {
-      "title": "Вот мой обзор по Discord!",
-      "description": "Создан в https://dumpus.app, попробуй сам!"
+      "title": "Вот мой обзор по Discord!"
     }
   },
   "exitingDemo": "Выходим...",

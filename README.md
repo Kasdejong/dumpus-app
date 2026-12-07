@@ -21,7 +21,8 @@
 </p>
 
 <p align="center">
-  Desktop builds for <a href="https://github.com/Androz2091/dumpus-app/releases/latest">Windows and macOS</a> · <a href="https://androz2091.fr/discord">Our Discord server</a>
+  The original Dumpus project (Androz2091): <a href="https://github.com/Androz2091/dumpus-app/releases/latest">desktop builds for Windows and macOS</a> · <a href="https://androz2091.fr/discord">its Discord server</a><br>
+  Questions about this fork: <a href="https://github.com/Kasdejong/dumpus-app/issues">GitHub issues</a>
 </p>
 
 ## What you get

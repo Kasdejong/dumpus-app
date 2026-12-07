@@ -294,7 +294,10 @@
     "recapDescription": "Share your recap with your friends on Twitter, Instagram, Reddit, Discord...! :)",
     "popup": {
       "title": "Here is my Discord recap!",
-      "description": "Generated on https://dumpus.app, try it yourself!"
+      "description": "Generated with github.com/Kasdejong/dumpus-app"
+    },
+    "card": {
+      "credit": "Generated with github.com/Kasdejong/dumpus-app"
     },
     "error": "An error occurred...",
     "close": "Close",
